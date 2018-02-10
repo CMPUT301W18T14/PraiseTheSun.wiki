@@ -20,7 +20,7 @@
 | Goal | Task is added to the requester's tasks and the system's database  |
 | Trigger | Task requester chooses the add task option  |
 | Precondition | Task requester is authenticated |
-| Postcondition | <ul><li> Task requester's tasks and the system are updated and reflect the new tasks addition. </li> <li> Task requester is returned to main page </li><ul/> |
+| Postcondition | <ul><li> Task requester's tasks and the system are updated and reflect the new tasks addition. </li> <li> Task requester is returned to main page </li></ul> |
 | Basic flow | 1) System prompts user to enter title and brief description <br/>2) Task requester inputs title <br/>3) Task requester inputs brief description <br/>4) System creates a task with title and brief description set as the user input and initial status as requested <br/>5) System adds newly created task to requester's tasks and the system's database |
 | Alternate flow | |
 | Exceptions | Title and brief description must not be empty. If empty, raise error. |
