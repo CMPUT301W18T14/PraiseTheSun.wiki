@@ -12,22 +12,6 @@
 | Exceptions |  |
 | Qualities |  |
 
-| User Story NUMBER | |
-| --- | --- |
-| Use Case Name |  |
-| Participating Actors |  |
-| Goal |  |
-| Trigger |  |
-| Preconditions | * item1
-                  * item2 |
-| Postconditions | <ul><li>item1</li><li>item2</li></ul> |
-| Basic flow | 1)  <br/>2) <br/>3)  <br/>4)  <br/>5)  |
-| Alternate flow |  |
-| Exceptions |  |
-| Qualities |  |
-
-
-
 | Use Case Name | Authenticate |
 | --- | --- |
 | Participating Actors | User |
