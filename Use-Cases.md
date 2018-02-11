@@ -12,8 +12,9 @@
 | Exceptions |  |
 | Qualities |  |
 
-| --- | --- |
+
 | Use Case Name | Authenticate |
+| --- | --- |
 | Participating Actors | User |
 | Goal | Verify the user’s credentials |
 | Trigger | System requires authentication |
