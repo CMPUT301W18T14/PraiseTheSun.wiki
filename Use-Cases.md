@@ -75,3 +75,16 @@
 | Alternate flow |  |
 | Exceptions |  |
 | Qualities |  |
+
+| User Story 02.01.01 | |
+| --- | --- |
+| Use Case Name | View Task Details |
+| Participating Actors | Task requester or provider |
+| Goal | View the details for a given task |
+| Trigger | Task requester or provider selects a given task that he'd like to see details for |
+| Preconditions | <ul><li> Task requester or provider is authenticated </li></ul> |
+| Postconditions | <ul><li> On success, task details for given task are displayed </li></ul> |
+| Basic flow | 1) Task requester or provider declares he would like to view the task details for a task <br/>2) System lists all tasks, prompting for a selection <br/>3) Task requester or provider browses and selects a task <br/>4) System presents all the details for a given task, including its title, description, status, and lowest bid so far (if any)  |
+| Alternate flow |  |
+| Exceptions | 2) If there are no tasks that been created yet <br/>2.1) System displays an error <br/>2.2) System returns task requester or provider to state they were in before step 1) |
+| Qualities |  |
