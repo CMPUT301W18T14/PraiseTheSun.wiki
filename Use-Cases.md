@@ -12,6 +12,18 @@
 | Exceptions |  |
 | Qualities |  |
 
+| --- | --- |
+| Use Case Name | Authenticate |
+| Participating Actors | User |
+| Goal | Verify the user’s credentials |
+| Trigger | System requires authentication |
+| Preconditions | |
+| Postconditions | <ul><li>User is authenticated and able to use the features of the app</li></ul> |
+| Basic flow | 1)System prompts user to enter username and password  <br/>2)User enters username and password <br/>3)System verifies that the credentials are valid  <br/>4)User is granted access to the application  |
+| Alternate flow | <br/>1)System prompts user to enter username and password<br/>2)User selects to create a new account because they do not have one<br/>3)System prompts user to enter contact information and to create a new username and password<br/>4)User provides the system with the requested information<br/>5)System creates the account with the given credentials and prompts the user to login again, returning to the basic flow.
+ |
+| Exceptions | Basic Flow <br/>3) Credentials are invalid<br/>3.1) System notifies user that the entered credentials are invalid and prompts user for re-entry of username and password<br/>Alternate Flow<br/>4)Username already in use<br/>4.1)System notifies user that the requested username is already in user a requests the user chooses a different one. |
+| Qualities |  |
 
 | User Story 01.01.01 | |
 | --- | --- |
