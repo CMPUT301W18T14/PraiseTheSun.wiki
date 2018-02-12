@@ -11,6 +11,7 @@
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
 | Qualities |  |
+| Related Artifacts |  |
 
 | Use Case Name | Authenticate |
 | --- | --- |
