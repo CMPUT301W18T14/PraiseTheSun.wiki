@@ -48,9 +48,8 @@
 | Exceptions | |
 | Qualities | |
 
-| User Story 01.01.01 | |
-| --- | --- |
 | Use Case Name | Add task |
+| --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task is added to the requester's tasks and the system's database  |
 | Trigger | Task requester chooses the add task option  |
@@ -61,9 +60,8 @@
 | Exceptions | 4) If title and brief description are not filled <br/>4.1) System displays error<br/>4.2) System returns to step 1 |
 | Qualities | |
 
-| User Story 01.02.01| |
-| --- | --- |
 | Use Case Name | View my tasks |
+| --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester views a list of his requested tasks with their titles and statuses |
 | Trigger | Task requester chooses the view my tasks option |
@@ -74,9 +72,8 @@
 | Exceptions |  |
 | Qualities |  |
 
-| User Story 01.03.01| |
-| --- | --- |
 | Use Case Name | Edit one of my tasks |
+| --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester edits one of his tasks |
 | Trigger | Task requester chooses edit option |
@@ -87,9 +84,8 @@
 | Exceptions | 3) User changes are illegal <br/>3.1) System displays an error <br/>3.2) System returns to step 1 |
 | Qualities |  |
 
-| User Story 01.04.01 | |
-| --- | --- |
 | Use Case Name | Delete one of my tasks |
+| --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester deletes one of his tasks |
 | Trigger | Task requester chooses the delete option |
@@ -100,9 +96,8 @@
 | Exceptions | 3) Task has status assigned <br/>3.1) System displays warning or error <br/>3.2) System returns to step 1 |
 | Qualities |  |
 
-| User Story 02.01.01 | |
-| --- | --- |
 | Use Case Name | View Task Details |
+| --- | --- |
 | Participating Actors | Task requester or provider |
 | Goal | View the details for a given task |
 | Trigger | Task requester or provider selects a given task that he'd like to see details for |
