@@ -19,10 +19,34 @@
 | Trigger | System requires authentication |
 | Preconditions | |
 | Postconditions | <ul><li>User is authenticated and able to use the features of the app</li></ul> |
-| Basic flow | 1)System prompts user to enter username and password  <br/>2)User enters username and password <br/>3)System verifies that the credentials are valid  <br/>4)User is granted access to the application  |
-| Alternate flow | <br/>1)System prompts user to enter username and password<br/>2)User selects to create a new account because they do not have one<br/>3)System prompts user to enter contact information and to create a new username and password<br/>4)User provides the system with the requested information<br/>5)System creates the account with the given credentials and prompts the user to login again, returning to the basic flow.
-| Exceptions | Basic Flow <br/>3) Credentials are invalid<br/>3.1) System notifies user that the entered credentials are invalid and prompts user for re-entry of username and password<br/>Alternate Flow<br/>4)Username already in use<br/>4.1)System notifies user that the requested username is already in user a requests the user chooses a different one. |
+| Basic flow | <ol><li>System prompts user to enter username and password</li><li>User enters username and password</li><li>System verifies that the credentials are valid</li><li>User is granted access to the application</li></ol>  |
+| Alternate flow | <ol><li>System prompts user to enter username and password</li><li>User selects to create a new account because they do not have one</li><li>System prompts user to enter contact information and to create a new username and password</li><li>User provides the system with the requested information</li><li>System creates the account with the given credentials and prompts the user to login again, returning to the basic flow.</li></ol>
+| Exceptions | Basic Flow<ol start="3"><li>Credentials are invalid<ol><li>System notifies user that the entered credentials are invalid and prompts user for re-entry of username and password</li></ol></li></ol>Alternate Flow<ol start="4"><li>Username already in use<ol><li>System notifies user that the requested username is already in use and requests the user choose a different one.</li></ol></li></ol> |
 | Qualities |  |
+
+| Use Case Name | EditProfile |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Change details in the users profile |
+| Trigger | User selects to edit profile |
+| Preconditions | <ul><li>User has an account</li><ul> |
+| Postconditions | <ul><li>Users account details are updated to the requested values</li></ul> |
+| Basic flow | <ol><li>User selects to edit Profile</li><li>System prompts the the user with the different details that are able to be changed</li><li>User changes the desired details</li><li>System Verifies the changes and applies them to the profile</li></ol>  |
+| Alternate Flow | |
+| Exceptions | <ol start="3"><li>A value entered is invalid<ol><li>System prompts user to re-enter that value</li></ol></li></ol> |
+| Qualities |  |
+
+| Use Case Name | ViewUserContactInformation |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Retrieve the contact information of a given username |
+| Trigger | User requests the contact information of a given username |
+| Preconditions | <ul><li>Requested username exists and has a profile</li><ul> |
+| Postconditions | <ul><li>User is given contact information about the username</li></ul> |
+| Basic flow | <ol><li>User requests contact information for a username</li><li>System retrieves the information and presents it to the user</li></ol>  |
+| Alternate Flow | |
+| Exceptions | |
+| Qualities | |
 
 | User Story 01.01.01 | |
 | --- | --- |
