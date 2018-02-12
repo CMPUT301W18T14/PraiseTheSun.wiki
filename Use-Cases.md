@@ -55,9 +55,9 @@
 | Trigger | Task requester chooses the add task option  |
 | Preconditions | <ul><li> Task requester is authenticated <li/><ul/> |
 | Postconditions | <ul><li> Task requester's tasks and the system are updated and reflect the new tasks addition </li></ul> |
-| Basic flow | 1) System prompts user to enter title and brief description <br/>2) Task requester inputs title <br/>3) Task requester inputs brief description <br/>4) System creates a task with title and brief description set to the user input and initial status set to requested <br/>5) System adds newly created task to requester's tasks and the system's database |
+| Basic flow | <ol><li> System prompts user to enter title and brief description <li/><li> Task requester inputs title <li/><li> Task requester inputs brief description <li/><li> System creates a task with title and brief description set to the user input and initial status set to requested <li/><li> System adds newly created task to requester's tasks and the system's database <li/><ol/> |
 | Alternate flow | |
-| Exceptions | 4) If title and brief description are not filled <br/>4.1) System displays error<br/>4.2) System returns to step 1 |
+| Exceptions | <ol start="4"><li> If title and brief description are not filled <ol><li> System displays error<li/><li> System returns to step 1 <li/><ol/><li/><ol/> |
 | Qualities | |
 
 | Use Case Name | View my tasks |
@@ -67,7 +67,7 @@
 | Trigger | Task requester chooses the view my tasks option |
 | Preconditions | <ul><li> Task requester is authenticated <li/><ul/> |
 | Postconditions | <ul><li> Task requester views a list of his tasks with their titles and statuses <li/><ul/> |
-| Basic flow | 1) Task requester requests to view his requested tasks <br/>2) System displays list of his requested tasks by displaying each tasks title and status <br/> |
+| Basic flow | <ol><li> Task requester requests to view his requested tasks <li/><li> System displays list of his requested tasks by displaying each tasks title and status <li/><ol/> |
 | Alternate flow |  |
 | Exceptions |  |
 | Qualities |  |
@@ -79,9 +79,9 @@
 | Trigger | Task requester chooses edit option |
 | Preconditions | <ul><li> Task requester is authenticated </li></ul> |
 | Postconditions | <ul><li> The chosen task to be edited has been edited and is updated in the users task and systems database </li></ul> |
-| Basic flow | 1) System displays all details of task chosen <br/>2) User selects and modifies the fields that he would like to change <br/>3) User notifies the system that he has finished editing <br/>4) System stores and updates the modified fields in the user tasks and the systems database <br/> |
+| Basic flow | <ol><li> System displays all details of task chosen <li/><li> User selects and modifies the fields that he would like to change <li/><li> User notifies the system that he has finished editing <li/><li> System stores and updates the modified fields in the user tasks and the systems database <li/><ol/> |
 | Alternate flow |  |
-| Exceptions | 3) User changes are illegal <br/>3.1) System displays an error <br/>3.2) System returns to step 1 |
+| Exceptions | <ol start="3"><li> User changes are illegal <ol><li> System displays an error <li/><li> System returns to step 1 <li/><ol/><li/><ol/> |
 | Qualities |  |
 
 | Use Case Name | Delete one of my tasks |
@@ -91,9 +91,9 @@
 | Trigger | Task requester chooses the delete option |
 | Preconditions | <ul><li> Task requester is authenticated </li></ul> |
 | Postconditions | <ul><li> The chosen task to be deleted has been removed from the user's task and systems database </li></ul> |
-| Basic flow | 1) System displays all details of chosen task<br/>2) User notifies the system that he would like to delete this task <br/>3) System asks user to confirm that he'd like to delete task <br/>4) User confirms <br/>5) System removes chosen task from user's tasks and the systems database |
+| Basic flow | <ol><li> System displays all details of chosen task <li/><li> User notifies the system that he would like to delete this task <li/><li> System asks user to confirm that he'd like to delete task <li/><li> User confirms <li/><li> System removes chosen task from user's tasks and the systems database <li/><ol/> |
 | Alternate flow |  |
-| Exceptions | 3) Task has status assigned <br/>3.1) System displays warning or error <br/>3.2) System returns to step 1 |
+| Exceptions | <ol start="3"><li> Task has status assigned <ol><li> System displays warning or error <li/><li> System returns to step 1 <li/><ol/><li/><ol/> |
 | Qualities |  |
 
 | Use Case Name | View Task Details |
@@ -103,7 +103,7 @@
 | Trigger | Task requester or provider selects a given task that he'd like to see details for |
 | Preconditions | <ul><li> Task requester or provider is authenticated </li></ul> |
 | Postconditions | <ul><li> On success, task details for given task are displayed </li></ul> |
-| Basic flow | 1) Task requester or provider declares he would like to view the task details for a task <br/><br/>2) System presents all the details for a given task, including its title, description, status, and lowest bid so far (if any)  |
+| Basic flow | <ol><li> Task requester or provider declares he would like to view the task details for a task <li/><li> System presents all the details for a given task, including its title, description, status, and lowest bid so far (if any) <li/><ol/> |
 | Alternate flow |  |
 | Exceptions |  |
 | Qualities |  |
