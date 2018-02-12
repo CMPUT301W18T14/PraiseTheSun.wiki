@@ -107,3 +107,14 @@
 | Alternate flow |  |
 | Exceptions |  |
 | Qualities |  |
+
+| Use Case Name | Task Provider Bidding |
+| Participating Actors | Task Provider |
+| Goal | To bid on a given task |
+| Trigger | On a task window, the Task Provider presses the bid button |
+| Preconditions | <ul><li>Task provider on the task requested list window</li><li>Task is biddable</li></ul> |
+| Postconditions | <ul><li>On success, the bid is placed on the task</li></ul> |
+| Basic flow | <ol><li>Task provider scrolls the task requested list until they find one of interest</li><li>They click on the task, and a windows pops up with more details</li><li>If the Task Provider finds the task compatible, they can click the bid button to inititate bidding</li><li>The bidding window pops up, prompting the user to input the amount they would like to bid, and to provide a small comment about why they would be a good fit</li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="3"><li>Maximum number of bids reached, Task Provider is notified<ol><li>Task provider returned to the list of tasks</li><li> </li></ol></li></ol> |
+| Qualities |  |
