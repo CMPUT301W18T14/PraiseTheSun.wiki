@@ -205,3 +205,41 @@
 | Exceptions | <ol start ="3"><li> No Tasks found that match the Task Providers submited Keywords <ol><li> Device notifys the Task Provider that no Tasks were found and suggests the use of new Keywords </li><li> Device returns to step 1 </li></ol></li></ol> <ol start ="3"><li> Search Query fails <ol><li> Device notifys the Task Provider that the search has Failed </li><li> Device returns to step 1 </li></ol>|
 | Qualities |  |
 | Related Artifacts | US 04.01.01 and 04.01.02|
+
+| Use Case Name | Add optional photograph to requester's task |
+| --- | --- |
+| Participating Actors | Task requester |
+| Goal | Task requester attaches one or more photographs as a viewable detail of a task |
+| Trigger | Task requester chooses the add photos option |
+| Preconditions | <ul><li>    </li><li>   </li></ul> |
+| Postconditions | <ul><li> On success, the photograph is added to the viewable information for the requester's task </li></ul> |
+| Basic flow | 1) System displays all details of chosen task<br/>2) User selects to view a photograph found in the  <br/>3) System asks user to confirm that he'd like to delete task <br/>4) User confirms <br/>5) System removes chosen task from user's tasks and the systems database <br/>6) Task requester is returned to viewing his task list  |
+| Alternate flow |  |
+| Exceptions |  |
+| Qualities |  |
+| Related Artifacts | US 01.01.01 and 01.03.01|
+
+| Use Case Name | ViewTaskPhotograph |
+| --- | --- |
+| Participating Actors | <ul><li> Task requester </li><li> Task provider </li></ul>|
+| Goal | View the photograph that is attached to the task that is currently being viewed |
+| Trigger | Task requester/provider selects one of the photos in a specific task's details |
+| Preconditions | <ul><li> Task requester/provider is viewing a task's details </li><li>  </li></ul> |
+| Postconditions | <ul><li> On success, the user is displayed the selected photograph </li></ul> |
+| Basic flow | 1) System displays all details of chosen task <br/>2) User selects to view a photograph found in the task's details <br/>3) System displays the selected image to the user <br/> |
+| Alternate flow |  |
+| Exceptions | <ol start="2"><li>Task has no photographs to view <ol><li>System does not offer the user the ability to view a photograph </li></ol> | |
+| Qualities |  |
+| Related Artifacts | US 02.01.01|
+
+| Use Case Name | ProperPhotographSize |
+| --- | --- |
+| Participating Actors | <ul><li> System Admin. </li><li> Task requester </li></ul> |
+| Goal | Validates that the photograph a task requester is currently trying to add to their task's details is under 35536 bytes|
+| Trigger | Task requester confirms the adding of a photograph to their task details |
+| Preconditions | <ul><li> Task requester is authenticated </li><li> Task requester is viewing his task list (see use case for User Story 01.02.01) </li></ul> |
+| Postconditions | <ul><li> Allows the photograph to be added to the task details </li><li> Task requester is returned to viewing his updated task list </li></ul> |
+| Basic flow | 1) System user confirms the adding of a photograph to their task <br/>2) System admin. uses checks to make sure the photograph is under the 65536 byte limit <br/>3) System confirms that the photograph has been attached to the task details <br/>4) User is returned to the task editing <br/> |
+| Alternate flow |  |
+| Exceptions |  |
+| Qualities |  |
