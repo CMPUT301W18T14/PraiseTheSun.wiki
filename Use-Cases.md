@@ -155,3 +155,15 @@
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li>If Task provider has no tasks or no bids on a task<ol><li>Once clicked on the prompt, a message pops up showing no bids or tasks, no window is changed</li></ol></li></ol> |
 | Qualities |  |
+
+| Use Case Name | Task Requester Views Bids On a Task|
+| --- | --- |
+| Participating Actors | Task requester |
+| Goal | To see the list of bids on the request|
+| Trigger | Task requester clicks on a task owned by the requester |
+| Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
+| Postconditions | <ul><li>The list of bids on the task, with the name, price, and comment of the bid shown</li></ul> |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relavant information shown</li><li>Task requester clicks on a task</li><li>A window with the list of bids, from best to worst, is displayed</li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="4"><li>If the task has no bids<ol><li>Once clicked on the prompt, a message pops up showing no bids, no window is changed</li></ol></li></ol> |
+| Qualities |  |
