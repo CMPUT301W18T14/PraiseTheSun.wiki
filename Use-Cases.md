@@ -192,9 +192,8 @@
 | Exceptions | </li></ol> |
 | Qualities |  |
 
-| User Story Number | US 04.01.01 and 04.01.02|
-| --- | --- |
 | Use Case Name | Search for Avilable Tasks |
+| --- | --- |
 | Participating Actors | Task Provider |
 | Goal | Find Avilable Tasks (Status either Requested or Bidded) that match with the Task Providers Keyword Query |
 | Trigger | Task Provider chooses the Search Option |
@@ -203,3 +202,5 @@
 | Basic flow | <ol><li> Device prompts Task Provider to enter Keywords</li><li> Task Provider submits Keywords</li><li>  Device lists matching Tasks with relavent information including the Task's title, status, lowest bid so far (if any) and the username of the Task Requestor who requested the Task</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="3"><li> No Tasks found that match the Task Providers submited Keywords <ol><li> Device notifys the Task Provider that no Tasks were found and suggests the use of new Keywords </li><li> Device returns to step 1 </li></ol></li></ol> <ol start ="3"><li> Search Query fails <ol><li> Device notifys the Task Provider that the search has Failed </li><li> Device returns to step 1 </li></ol>|
+| Qualities |  |
+| Related Artifacts | US 04.01.01 and 04.01.02|
