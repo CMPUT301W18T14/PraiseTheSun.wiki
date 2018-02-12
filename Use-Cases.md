@@ -117,7 +117,7 @@
 | Postconditions | <ul><li>On success, the bid is placed on the task</li></ul> |
 | Basic flow | <ol><li>Task provider scrolls the task requested list until they find one of interest</li><li>They click on the task, and a windows pops up with more details, such as whether it is requested or bidded</li><li>If the Task Provider finds the task compatible, they can click the bid button to inititate bidding</li><li>The bidding window pops up, prompting the user to input the amount they would like to bid, and to provide a small comment about why they would be a good fit</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="3"><li>Shows best previous bid<ol><li>Task provider is shown a bidding window with the best previous bid information to compare against</li><li> </li></ol></li></ol> |
+| Exceptions | <ol start ="3"><li>Shows best previous bid<ol><li>Task provider is shown a bidding window with the best previous bid information to compare against</li></ol></li></ol> |
 | Qualities |  |
 
 | Use Case Name | Task Provider Views List of Tasks |
