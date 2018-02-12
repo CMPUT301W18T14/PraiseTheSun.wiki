@@ -132,7 +132,7 @@
 | Exceptions | <ol start ="3"><li>Internet connection not found<ol><li>Task provider is shown previously loaded list of tasks</li></ol></li></ol> |
 | Qualities |  |
 
-| Use Case Name | Task requester notified of task bids|
+| Use Case Name | Task Requester Notified of Task Bids|
 | --- | --- |
 | Participating Actors | Task requester and Task Provider |
 | Goal | To notify task requester of a bid placed by a Task provider |
