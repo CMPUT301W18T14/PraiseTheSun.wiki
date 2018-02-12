@@ -7,9 +7,9 @@
 | Trigger |  |
 | Preconditions | <ul><li>item1</li><li>item2</li></ul> |
 | Postconditions | <ul><li>item1</li><li>item2</li></ul> |
-| Basic flow | 1)  <br/>2) <br/>3)  <br/>4)  <br/>5)  |
+| Basic flow | <ol><li> </li><li> </li><li> </li><li> </li></ol>  |
 | Alternate flow |  |
-| Exceptions |  |
+| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
 | Qualities |  |
 
 | Use Case Name | Authenticate |
