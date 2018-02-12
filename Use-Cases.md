@@ -129,5 +129,5 @@
 | Postconditions | <ul><li>On success, task provider is displayed the list of tasks with the requester username, title, status, lowest bid so far, and the Task provider's bid if placed.</li></ul> |
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>They click on the view task, and the window is changed to show an updated list of tasks</li><li>The Task Provider can look through the list of tasks by scrolling</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="3"><li>Internet connection not found<ol><li>Task provider is shown previously loaded list of tasks</li><li> </li></ol></li></ol> |
+| Exceptions | <ol start ="3"><li>Internet connection not found<ol><li>Task provider is shown previously loaded list of tasks</li></ol></li></ol> |
 | Qualities |  |
