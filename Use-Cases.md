@@ -167,3 +167,15 @@
 | Alternate flow |  |
 | Exceptions | <ol start ="4"><li>If the task has no bids<ol><li>Once clicked on the prompt, a message pops up showing no bids, no window is changed</li></ol></li></ol> |
 | Qualities |  |
+
+| Use Case Name | Task Requester Accepts a Bid On a Task|
+| --- | --- |
+| Participating Actors | Task requester |
+| Goal | To see the list of bids on the request|
+| Trigger | Task requester clicks on a bid placed on the task |
+| Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
+| Postconditions | <ul><li>The bid is accepted, no new bids will show, and the task will no longer be visible in the list of tasks for task providers</li></ul> |
+| Basic flow | <ol><li>Task provider is logged in to the device and on the page with the list of bids for a task</li><li>Task provider clicks on a bid</li><li>Task provider clicks on accept bid</li><li>Bid is accepted, other bids are removed from the task</li><li>The task requester is returned to the task page where the task status is changed to in-progress</li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="4"><li>If the accepted bid is removed<ol><li>User notified the bid is removed and asked to accept another bid</li></ol></li></ol> |
+| Qualities |  |
