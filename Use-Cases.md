@@ -66,7 +66,7 @@
 | Goal | Task requester views a list of his requested tasks with their titles and statuses |
 | Trigger | Task requester chooses the view my tasks option |
 | Preconditions | <ul><li>Task requester is authenticated</li></ul> |
-| Postconditions | <ul><li>Task requester views a list of his tasks with their titles and statuses</li/></ul> |
+| Postconditions | <ul><li>Task requester views a list of his tasks with their titles and statuses</li></ul> |
 | Basic flow | <ol><li>Task requester requests to view his requested tasks</li><li>System displays list of his requested tasks by displaying each tasks title and status</li></ol> |
 | Alternate flow |  |
 | Exceptions |  |
