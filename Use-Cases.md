@@ -115,7 +115,19 @@
 | Trigger | On a task window, the Task Provider presses the bid button |
 | Preconditions | <ul><li>Task provider on the task requested list window</li><li>Task is biddable</li></ul> |
 | Postconditions | <ul><li>On success, the bid is placed on the task</li></ul> |
-| Basic flow | <ol><li>Task provider scrolls the task requested list until they find one of interest</li><li>They click on the task, and a windows pops up with more details</li><li>If the Task Provider finds the task compatible, they can click the bid button to inititate bidding</li><li>The bidding window pops up, prompting the user to input the amount they would like to bid, and to provide a small comment about why they would be a good fit</li></ol>  |
+| Basic flow | <ol><li>Task provider scrolls the task requested list until they find one of interest</li><li>They click on the task, and a windows pops up with more details, such as whether it is requested or bidded</li><li>If the Task Provider finds the task compatible, they can click the bid button to inititate bidding</li><li>The bidding window pops up, prompting the user to input the amount they would like to bid, and to provide a small comment about why they would be a good fit</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="3"><li>Maximum number of bids reached, Task Provider is notified<ol><li>Task provider returned to the list of tasks</li><li> </li></ol></li></ol> |
+| Exceptions | <ol start ="3"><li>Shows best previous bid<ol><li>Task provider is shown a bidding window with the best previous bid information to compare against</li><li> </li></ol></li></ol> |
+| Qualities |  |
+
+| Use Case Name | Task Provider Views List of Tasks |
+| --- | --- |
+| Participating Actors | Task Provider |
+| Goal | To view requested and bidded tasks |
+| Trigger | On main window, the Task Provider presses the view tasks button |
+| Preconditions | <ul><li>Task provider authenticated and logged in</li><li>The device is connected to the internet to update list of tasks</li></ul> |
+| Postconditions | <ul><li>On success, task provider is displayed the list of tasks with the requester username, title, status, lowest bid so far, and the Task provider's bid if placed.</li></ul> |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>They click on the view task, and the window is changed to show an updated list of tasks</li><li>The Task Provider can look through the list of tasks by scrolling</li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="3"><li>Internet connection not found<ol><li>Task provider is shown previously loaded list of tasks</li><li> </li></ol></li></ol> |
 | Qualities |  |
