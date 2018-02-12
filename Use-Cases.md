@@ -131,3 +131,16 @@
 | Alternate flow |  |
 | Exceptions | <ol start ="3"><li>Internet connection not found<ol><li>Task provider is shown previously loaded list of tasks</li></ol></li></ol> |
 | Qualities |  |
+
+| Use Case Name | Task requester notified of task bids|
+| --- | --- |
+| Participating Actors | Task requester and Task Provider |
+| Goal | To notify task requester of a bid placed by a Task provider |
+| Trigger | When a Task provider successfully bids on a task by the task requester |
+| Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li></ul> |
+| Postconditions | <ul><li>Notification about a bid is shown to the Task provider in a window</li></ul> |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Notification of a new bid is shown on the device</li><li>Once task provider clicks on the notification, a window showing the task and bid details is opened</li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="2"><li>If Task provider is already within the app, the notification is shown in a corner<ol><li>Once clicked, the window showing the task and bid details is opened</li></ol></li></ol> |
+| Qualities |  |
+
