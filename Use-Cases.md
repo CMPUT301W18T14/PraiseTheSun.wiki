@@ -144,3 +144,14 @@
 | Exceptions | <ol start ="2"><li>If Task provider is already within the app, the notification is shown in a corner<ol><li>Once clicked, the window showing the task and bid details is opened</li></ol></li></ol> |
 | Qualities |  |
 
+| Use Case Name | Task Requester Views Tasks Bidded On|
+| --- | --- |
+| Participating Actors | Task requester |
+| Goal | To see the list of tasks requested by the Task requester for which there is a bid|
+| Trigger | Task requester clicks on a button to view bidded tasks |
+| Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester has at least one bidded task</li></ul> |
+| Postconditions | <ul><li>List of tasks bidded on, with information about the number of bids and best bid prices</li></ul> |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relavant information shown</li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="2"><li>If Task provider has no tasks or no bids on a task<ol><li>Once clicked on the prompt, a message pops up showing no bids or tasks, no window is changed</li></ol></li></ol> |
+| Qualities |  |
