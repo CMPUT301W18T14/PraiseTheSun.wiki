@@ -109,6 +109,7 @@
 | Qualities |  |
 
 | Use Case Name | Task Provider Bidding |
+| --- | --- |
 | Participating Actors | Task Provider |
 | Goal | To bid on a given task |
 | Trigger | On a task window, the Task Provider presses the bid button |
