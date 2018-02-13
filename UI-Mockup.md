@@ -1,1 +1,1 @@
-![UI Mockup](https://drive.google.com/file/d/16Fd7mM8_g0_HRna31tBHmQs-5g2V9fvW/view)
+![UI Mockup](https://imgur.com/cLOxMxq)
