@@ -1,1 +1,1 @@
-![UI Mockup](https://imgur.com/cLOxMxq)
+[Imgur](https://i.imgur.com/cLOxMxq.png)
