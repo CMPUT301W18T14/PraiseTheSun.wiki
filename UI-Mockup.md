@@ -1,1 +1,1 @@
-[UI Mockup](https://i.imgur.com/cLOxMxq.png)
+[UI Mockup](https://github.com/CMPUT301W18T14/PraiseTheSun/blob/master/CMPUT301%20Team%2014%20Project%20Storyboard.png)
