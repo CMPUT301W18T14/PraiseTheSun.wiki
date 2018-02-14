@@ -280,6 +280,6 @@
 | Postconditions | <ul><li> On success, the geo location and status of nearby task is displayed on a map for the user to see</li></ul> |
 | Basic flow | <ol><li>	Task provider selects to view tasks near them </li><li> System gets the task provider's current location </li><li> System compares this location to the tasks that have a geo location </li><li> System finds locations that are within 5km<li> Displays the relevant locations with there status on a map</li></ol>|
 | Alternate flow |  |
-| Exceptions | <ol start="2"><li>There are no tasks within 5km<li> System notifies the task provider that there are no tasks within 5km this and returns them to their previous action </li></ol><ol start="3"><li>The user's location is not available to the system<ol><li> System notifies the user their location is unavailable and returns the user to their previous action </li></ol> |
+| Exceptions | <ol start="2"><li>There are no tasks within 5km <ol><li> System notifies the task provider that there are no tasks within 5km this and returns them to their previous action </li></ol></li></ol><ol start="3"><li>The user's location is not available to the system<ol><li> System notifies the user their location is unavailable and returns the user to their previous action </li></ol></li></ol> |
 | Qualities |  |
 | Related Artifacts | |
