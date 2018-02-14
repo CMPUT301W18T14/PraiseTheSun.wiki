@@ -18,3 +18,5 @@
 * ebay
 * Ammazon MechanicalTurk
 
+**LISCENCE**
+
