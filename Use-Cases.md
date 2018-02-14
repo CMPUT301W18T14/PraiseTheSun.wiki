@@ -264,7 +264,7 @@
 | Goal | User can view the geo location on a map for the currently selected task |
 | Trigger | User selects to view the geo location of the task that's currently being viewed |
 | Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> User is viewing the details of a task </li></ul> |
-| Postconditions | <ul><li> On success, the geo location of the task is displayed on a map for the user to see</li></ul> |
+| Postconditions | <ul><li> On success, the geo location of tasks within 5km of the task provider current location is displayed on a map for the user to see</li></ul> |
 | Basic flow | <ol><li>System displays all details of chosen task </li><li> User selects to view a photograph found in the task's details </li><li> System displays the selected image to the user </li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start="2"><li>Task has no geo location data to view <ol><li>System does not offer the user the ability to view the geo location information on a map </li></ol> | |
@@ -280,6 +280,6 @@
 | Postconditions | <ul><li> On success, the geo location and status of nearby task is displayed on a map for the user to see</li></ul> |
 | Basic flow | <ol><li>	Task provider selects to view tasks near them </li><li> System gets the task provider's current location </li><li> System compares this location to the tasks that have a geo location </li><li> System finds locations that are within 5km<li> Displays the relevant locations with there status on a map</li></ol>|
 | Alternate flow |  |
-| Exceptions | <ol start="2"><li>There are no tasks within 5km <ol><li> System notifies the task provider that there are no tasks within 5km this and returns them to their previous action </li></ol>  <ol start="3"><li>The user's location is not available to the system<ol><li> System notifies the user their location is unavailable and returns the user to their previous action </li></ol> |
+| Exceptions | <ol start="2"><li>There are no tasks within 5km<li> System notifies the task provider that there are no tasks within 5km this and returns them to their previous action </li></ol><ol start="3"><li>The user's location is not available to the system<ol><li> System notifies the user their location is unavailable and returns the user to their previous action </li></ol> |
 | Qualities |  |
 | Related Artifacts | |
