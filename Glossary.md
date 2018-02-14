@@ -12,9 +12,9 @@
 
 **COMPETITIVE PRODUCTS**
 
-Kijiji
-TaskRabbit
-Uber
-ebay
-Ammazon MechanicalTurk
+* Kijiji
+* TaskRabbit
+* Uber
+* ebay
+* Ammazon MechanicalTurk
 
