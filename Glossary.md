@@ -9,3 +9,12 @@
 **Task:** A Task is a unit of work that is requested to be done by a Task Requestor. Task Providers bid to complete this work, the Provider with the winning bid (As chosen by the Task Requestor) gets assigned the Task. A Task can have 4 statuses; Requested (A posted task has no Bids), Bidded (A posted task has one or more Bids), Assigned (A task has been assigned to a Task Provider) and Completed (A Task is deemed complete by the Task Requestor). A person asking for someone to deliver a package for them would be a simple example of a Task
   
 **Bid:** A bid is a monetary value indicating the cost at which a Task Provider would complete a requested Task. Along with a bid is a short description detailing why a certain Task Provider is more suitable to complete a Task then his/her competitors. It is up to the Task Provider to select a winning bid.
+
+**COMPETITIVE PRODUCTS**
+
+Kijiji
+TaskRabbit
+Uber
+ebay
+Ammazon MechanicalTurk
+
