@@ -129,7 +129,7 @@
 | Trigger | On a task window, the Task Provider presses the bid button |
 | Preconditions | <ul><li>Task provider on the task requested list window</li><li>Task is biddable</li></ul> |
 | Postconditions | <ul><li>On success, the bid is placed on the task</li></ul> |
-| Basic flow | <ol><li>Task provider scrolls the task requested list until they find one of interest</li><li>They click on the task, and a windows pops up with more details, such as whether it is requested or bidded</li><li>If the Task Provider finds the task compatible, they can click the bid button to inititate bidding</li><li>The bidding window pops up, prompting the user to input the amount they would like to bid, and to provide a small comment about why they would be a good fit</li></ol>  |
+| Basic flow | <ol><li>Task provider scrolls the task requested list until they find one of interest</li><li>They click on the task, and a windows pops up with more details, such as whether it is requested or bidded</li><li>If the Task Provider finds the task compatible, they can click the bid button to initiate bidding</li><li>The bidding window pops up, prompting the user to input the amount they would like to bid, and to provide a small comment about why they would be a good fit</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="3"><li>Shows best previous bid<ol><li>Task provider is shown a bidding window with the best previous bid information to compare against</li></ol></li></ol> |
 | Qualities |  |
@@ -165,7 +165,7 @@
 | Trigger | Task requester clicks on a button to view bidded tasks |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester has at least one bidded task</li></ul> |
 | Postconditions | <ul><li>List of tasks bidded on, with information about the number of bids and best bid prices</li></ul> |
-| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relavant information shown</li></ol>  |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relevant information shown</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li>If Task provider has no tasks or no bids on a task<ol><li>Once clicked on the prompt, a message pops up showing no bids or tasks, no window is changed</li></ol></li></ol> |
 | Qualities |  |
@@ -177,7 +177,7 @@
 | Trigger | Task requester clicks on a task owned by the requester |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
 | Postconditions | <ul><li>The list of bids on the task, with the name, price, and comment of the bid shown</li></ul> |
-| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relavant information shown</li><li>Task requester clicks on a task</li><li>A window with the list of bids, from best to worst, is displayed</li></ol>  |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relevant information shown</li><li>Task requester clicks on a task</li><li>A window with the list of bids, from best to worst, is displayed</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="4"><li>If the task has no bids<ol><li>Once clicked on the prompt, a message pops up showing no bids, no window is changed</li></ol></li></ol> |
 | Qualities |  |
@@ -209,26 +209,27 @@
 | Use Case Name | Search for Avilable Tasks |
 | --- | --- |
 | Participating Actors | Task Provider |
-| Goal | Find Avilable Tasks (Status either Requested or Bidded) that match with the Task Providers Keyword Query |
+| Goal | Find Available Tasks (Status either Requested or Bidded) that match with the Task Providers Keyword Query |
 | Trigger | Task Provider chooses the Search Option |
 | Preconditions | <ul><li>Task provider is authenticated</li><li>The device is connected to the internet</li></ul> |
-| Postconditions | <ul><li>On Succses, Matching Tasks are displayed </li></ul> |
-| Basic flow | <ol><li> Device prompts Task Provider to enter Keywords</li><li> Task Provider submits Keywords</li><li>  Device lists matching Tasks with relavent information including the Task's title, status, lowest bid so far (if any) and the username of the Task Requestor who requested the Task</li></ol>  |
+| Postconditions | <ul><li>On Success, Matching Tasks are displayed </li></ul> |
+| Basic flow | <ol><li> Device prompts Task Provider to enter Keywords</li><li> Task Provider submits Keywords</li><li>  Device lists matching Tasks with relevant information including the Task's title, status, lowest bid so far (if any) and the username of the Task Requester who requested the Task</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="3"><li> No Tasks found that match the Task Providers submited Keywords <ol><li> Device notifys the Task Provider that no Tasks were found and suggests the use of new Keywords </li><li> Device returns to step 1 </li></ol></li></ol> <ol start ="3"><li> Search Query fails <ol><li> Device notifys the Task Provider that the search has Failed </li><li> Device returns to step 1 </li></ol>|
+| Exceptions | <ol start ="3"><li> No Tasks found that match the Task Providers submitted Keywords <ol><li> Device notifys the Task Provider that no Tasks were found and suggests the use of new Keywords </li><li> Device returns to step 1 </li></ol></li></ol> <ol start ="3"><li> Search Query fails <ol><li> Device notifys the Task Provider that the search has Failed </li><li> Device returns to step 1 </li></ol>|
 | Qualities |  |
 | Related Artifacts | US 04.01.01 and 04.01.02|
 
-| Use Case Name | Add optional photograph to requester's task |
+
+| Use Case Name | AddTaskPhotograph |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester attaches one or more photographs as a viewable detail of a task |
 | Trigger | Task requester chooses the add photos option |
-| Preconditions | <ul><li>    </li><li>   </li></ul> |
+| Preconditions | <ul><li> Task requester is authenticated </li><li> User is editing their task's details </li></ul> |
 | Postconditions | <ul><li> On success, the photograph is added to the viewable information for the requester's task </li></ul> |
-| Basic flow | 1) System displays all details of chosen task<br/>2) User selects to view a photograph found in the  <br/>3) System asks user to confirm that he'd like to delete task <br/>4) User confirms <br/>5) System removes chosen task from user's tasks and the systems database <br/>6) Task requester is returned to viewing his task list  |
+| Basic flow | 1) System displays all details of chosen task<br/>2) User selects to view a photograph found in the task details <br/>3) User requests to add a photograph <br/>4) System verifies the adding of the photograph <br/>5) User returns to the editing of their task details <br/>  |
 | Alternate flow |  |
-| Exceptions |  |
+| Exceptions | <ol start ="2"><li> Photograph being added is larger than 65535 bytes <ol><li> System notifies the task requester that there photograph being added exceeds the maximum size allowed </li><li> Device returns to the  task detail editing </li></ol> |
 | Qualities |  |
 | Related Artifacts | US 01.01.01 and 01.03.01|
 
@@ -237,22 +238,10 @@
 | Participating Actors | <ul><li> Task requester </li><li> Task provider </li></ul>|
 | Goal | View the photograph that is attached to the task that is currently being viewed |
 | Trigger | Task requester/provider selects one of the photos in a specific task's details |
-| Preconditions | <ul><li> Task requester/provider is viewing a task's details </li><li>  </li></ul> |
+| Preconditions | <ul><li> User is authenticated </li> <li> Task requester/provider is viewing a task's details </li></ul> |
 | Postconditions | <ul><li> On success, the user is displayed the selected photograph </li></ul> |
 | Basic flow | 1) System displays all details of chosen task <br/>2) User selects to view a photograph found in the task's details <br/>3) System displays the selected image to the user <br/> |
 | Alternate flow |  |
 | Exceptions | <ol start="2"><li>Task has no photographs to view <ol><li>System does not offer the user the ability to view a photograph </li></ol> | |
 | Qualities |  |
 | Related Artifacts | US 02.01.01|
-
-| Use Case Name | ProperPhotographSize |
-| --- | --- |
-| Participating Actors | <ul><li> System Admin. </li><li> Task requester </li></ul> |
-| Goal | Validates that the photograph a task requester is currently trying to add to their task's details is under 35536 bytes|
-| Trigger | Task requester confirms the adding of a photograph to their task details |
-| Preconditions | <ul><li> Task requester is authenticated </li><li> Task requester is viewing his task list (see use case for User Story 01.02.01) </li></ul> |
-| Postconditions | <ul><li> Allows the photograph to be added to the task details </li><li> Task requester is returned to viewing his updated task list </li></ul> |
-| Basic flow | 1) System user confirms the adding of a photograph to their task <br/>2) System admin. uses checks to make sure the photograph is under the 65536 byte limit <br/>3) System confirms that the photograph has been attached to the task details <br/>4) User is returned to the task editing <br/> |
-| Alternate flow |  |
-| Exceptions |  |
-| Qualities |  |
