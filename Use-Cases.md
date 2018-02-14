@@ -35,7 +35,7 @@
 | Exceptions | <ol start="4"><li>Username already in use<ol><li>System notifies user that the requested username is already in use and requests the user choose a different one.</li></ol></li></ol> |
 | Related Artifacts | Authenticate, US 03.01.01 |
 
-| Use Case 3 | EditProfile |
+| Use Case 3 | Edit Profile |
 | --- | --- |
 | Participating Actors | User |
 | Goal | Change details in the users profile |
@@ -47,7 +47,7 @@
 | Exceptions | <ol start="3"><li>A value entered is invalid<ol><li>System notifies the user that the entered value was invalid</li><li>System returns to step 2</ol></li></ol> |
 | Related Artifacts | US 03.02.01 |
 
-| Use Case 4 | ViewUserContactInformation |
+| Use Case 4 | View User Contact Information |
 | --- | --- |
 | Participating Actors | User |
 | Goal | Retrieve the contact information of a given username |
@@ -224,7 +224,7 @@
 | Qualities |  |
 | Related Artifacts | US 04.01.01 and 04.01.02|
 
-| Use Case Name | AddTaskPhotograph |
+| Use Case Name | Add Task Photograph |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester attaches one or more photographs as a viewable detail of a task |
@@ -237,7 +237,7 @@
 | Qualities |  |
 | Related Artifacts | US 01.01.01 and 01.03.01|
 
-| Use Case Name | ViewTaskPhotograph |
+| Use Case Name | View Task Photograph |
 | --- | --- |
 | Participating Actors | <ul><li> Task requester </li><li> Task provider </li></ul>|
 | Goal | View the photograph that is attached to the task that is currently being viewed |
@@ -250,7 +250,7 @@
 | Qualities |  |
 | Related Artifacts | US 02.01.01|
 
-| Use Case Name | GeoLocationSet |
+| Use Case Name | GeoLocation Set |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | To add a geographical location as a viewable detail of the requester's task |
@@ -263,7 +263,7 @@
 | Qualities |  |
 | Related Artifacts | US 01.01.01 and 01.03.01|
 
-| Use Case Name | GeoLocationView |
+| Use Case Name | GeoLocation View |
 | --- | --- |
 | Participating Actors | <ul><li> Task Provider </li><li> Task Requester </li></ul>|
 | Goal | User can view the geo location on a map for the currently selected task |
@@ -276,7 +276,7 @@
 | Qualities |  |
 | Related Artifacts | US 02.01.01|
 
-| Use Case Name | GeoLocationNearby |
+| Use Case Name | GeoLocation Nearby |
 | --- | --- |
 | Participating Actors | <ul><li> Task Provider </li></ul>|
 | Goal | User can view a map with all the geo location positions and status of tasks within 5km from your location  |
