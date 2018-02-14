@@ -219,7 +219,6 @@
 | Qualities |  |
 | Related Artifacts | US 04.01.01 and 04.01.02|
 
-
 | Use Case Name | AddTaskPhotograph |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -227,7 +226,7 @@
 | Trigger | Task requester chooses the add photos option |
 | Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> Task requester is editing their task's details </li></ul> |
 | Postconditions | <ul><li> On success, the photograph is added to the viewable information for the requester's task </li></ul> |
-| Basic flow | 1) System displays all details of chosen task<br/>2) User selects to view a photograph found in the task details <br/>3) User requests to add a photograph <br/>4) System verifies the adding of the photograph <br/>5) User returns to the editing of their task details <br/>  |
+| Basic flow | <ol><li> System displays all details of the requesters chosen task </li><li> User requests to add a photograph </li><li> System verifies the adding of the photograph </li><li> User returns to the editing of their task details </li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li> Photograph being added is larger than 65535 bytes <ol><li> System notifies the task requester that there photograph being added exceeds the maximum size allowed </li><li> Device returns to the  task detail editing </li></ol> |
 | Qualities |  |
@@ -240,8 +239,47 @@
 | Trigger | Task requester/provider selects one of the photos in a specific task's details |
 | Preconditions | <ul><li> Task requester authenticated and logged in to the app </li> <li> Task requester/provider is viewing a task's details </li></ul> |
 | Postconditions | <ul><li> On success, the user is displayed the selected photograph </li></ul> |
-| Basic flow | 1) System displays all details of chosen task <br/>2) User selects to view a photograph found in the task's details <br/>3) System displays the selected image to the user <br/> |
+| Basic flow | <ol><li>System displays all details of chosen task </li><li> User selects to view a photograph found in the task's details </li><li> System displays the selected image to the user </li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start="2"><li>Task has no photographs to view <ol><li>System does not offer the user the ability to view a photograph </li></ol> | |
 | Qualities |  |
 | Related Artifacts | US 02.01.01|
+
+| Use Case Name | GeoLocationSet |
+| --- | --- |
+| Participating Actors | Task requester |
+| Goal | To add a geographical location as a viewable detail of the requester's task |
+| Trigger | Task requester chooses a location on a map |
+| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> Task requester is editing their task's details </li></ul>  |
+| Postconditions | <ul><li> On success, there will be a geo location attached to the task's details</li></ul> |
+| Basic flow | <ol><li> System displays all details of the requesters chosen task</li><li> User selects to add a geo location to the task details </li><li> System requests the location from the user </li><li> System verifies the location added </li><li> User returns to the editing of their task details </li></ol> |
+| Alternate flow |  |
+| Exceptions |  |
+| Qualities |  |
+| Related Artifacts | US 01.01.01 and 01.03.01|
+
+| Use Case Name | GeoLocationView |
+| --- | --- |
+| Participating Actors | <ul><li> Task Provider </li><li> Task Requester </li></ul>|
+| Goal | User can view the geo location on a map for the currently selected task |
+| Trigger | User selects to view the geo location of the task that's currently being viewed |
+| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> User is viewing the details of a task </li></ul> |
+| Postconditions | <ul><li> On success, the geo location of the task is displayed on a map for the user to see</li></ul> |
+| Basic flow | <ol><li>System displays all details of chosen task </li><li> User selects to view a photograph found in the task's details </li><li> System displays the selected image to the user </li></ol> |
+| Alternate flow |  |
+| Exceptions | <ol start="2"><li>Task has no geo location data to view <ol><li>System does not offer the user the ability to view the geo location information on a map </li></ol> | |
+| Qualities |  |
+| Related Artifacts | US 02.01.01|
+
+| Use Case Name | GeoLocationNearby |
+| --- | --- |
+| Participating Actors | <ul><li> Task Provider </li></ul>|
+| Goal | User can view a map with all the geo location positions and status of tasks within 5km from your location  |
+| Trigger | User selects to view the geo location of nearby tasks |
+| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> User's current location is available to the system </li></ul> |
+| Postconditions | <ul><li> On success, the geo location and status of nearby task is displayed on a map for the user to see</li></ul> |
+| Basic flow | <ol><li>	Task provider selects to view tasks near them </li><li> System gets the task provider's current location </li><li> System compares this location to the tasks that have a geo location </li><li> System finds locations that are within 5km<li> Displays the relevant locations with there status on a map</li></ol>|
+| Alternate flow |  |
+| Exceptions | <ol start="2"><li>There are no tasks within 5km <ol><li> System notifies the task provider that there are no tasks within 5km this and returns them to their previous action </li></ol>  <ol start="3"><li>The user's location is not available to the system<ol><li> System notifies the user their location is unavailable and returns the user to their previous action </li></ol> |
+| Qualities |  |
+| Related Artifacts | |
