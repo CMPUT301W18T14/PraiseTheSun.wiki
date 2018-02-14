@@ -206,7 +206,7 @@
 | Exceptions | </li></ol> |
 | Qualities |  |
 
-| Use Case Name | Search for Avilable Tasks |
+| Use Case Name | Search for Available Tasks |
 | --- | --- |
 | Participating Actors | Task Provider |
 | Goal | Find Available Tasks (Status either Requested or Bidded) that match with the Task Providers Keyword Query |
@@ -225,7 +225,7 @@
 | Participating Actors | Task requester |
 | Goal | Task requester attaches one or more photographs as a viewable detail of a task |
 | Trigger | Task requester chooses the add photos option |
-| Preconditions | <ul><li> Task requester is authenticated </li><li> User is editing their task's details </li></ul> |
+| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> Task requester is editing their task's details </li></ul> |
 | Postconditions | <ul><li> On success, the photograph is added to the viewable information for the requester's task </li></ul> |
 | Basic flow | 1) System displays all details of chosen task<br/>2) User selects to view a photograph found in the task details <br/>3) User requests to add a photograph <br/>4) System verifies the adding of the photograph <br/>5) User returns to the editing of their task details <br/>  |
 | Alternate flow |  |
@@ -238,7 +238,7 @@
 | Participating Actors | <ul><li> Task requester </li><li> Task provider </li></ul>|
 | Goal | View the photograph that is attached to the task that is currently being viewed |
 | Trigger | Task requester/provider selects one of the photos in a specific task's details |
-| Preconditions | <ul><li> User is authenticated </li> <li> Task requester/provider is viewing a task's details </li></ul> |
+| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li> <li> Task requester/provider is viewing a task's details </li></ul> |
 | Postconditions | <ul><li> On success, the user is displayed the selected photograph </li></ul> |
 | Basic flow | 1) System displays all details of chosen task <br/>2) User selects to view a photograph found in the task's details <br/>3) System displays the selected image to the user <br/> |
 | Alternate flow |  |
