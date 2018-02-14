@@ -302,3 +302,17 @@ requester username, title, status, and accepted bid. </li></ol>  |
 | Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
 | Qualities |  |
 | Related Artifacts | US 06.01.01 |
+
+| Use Case Name | View Task with status: Assigned |
+| --- | --- |
+| Participating Actors | Task Requester |
+| Goal | List of task with status: Assigned  |
+| Trigger | Task Requester chooses the view task with status: assigned option |
+| Preconditions | <ul><li>Task Requester is authenticated |
+| Postconditions | <ul><li>Task Requester views a list of task with status: Assigned</li> |
+| Basic flow | <ol><li> Task Requester request to view task with status: Assigned </li><li> System displays a lost of his task with status: Assigned,  each with its
+task provider username, title, status, and accepted bid. </li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
+| Qualities |  |
+| Related Artifacts | US 06.02.01 |
