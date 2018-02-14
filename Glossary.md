@@ -19,6 +19,7 @@
 * Ammazon MechanicalTurk
 
 **LISCENCE**
+
 Copyright 2018 CMPUT301W18T14
 
 Licensed under the Apache License, Version 2.0 (the "License");
