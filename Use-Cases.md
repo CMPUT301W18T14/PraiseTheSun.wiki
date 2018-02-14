@@ -288,3 +288,17 @@
 | Exceptions | <ol start="2"><li>There are no tasks within 5km <ol><li> System notifies the task provider that there are no tasks within 5km this and returns them to their previous action </li></ol></li></ol><ol start="3"><li>The user's location is not available to the system<ol><li> System notifies the user their location is unavailable and returns the user to their previous action </li></ol></li></ol> |
 | Qualities |  |
 | Related Artifacts | |
+
+| Use Case Name | View Task Assigned |
+| --- | --- |
+| Participating Actors | Task Provider |
+| Goal | List of task assigned made viewable  |
+| Trigger | Task Provider chooses the view task assigned option |
+| Preconditions | <ul><li>Task Provider is authenticated |
+| Postconditions | <ul><li>Task Provider views a list of task he is assigned</li> |
+| Basic flow | <ol><li> Task Provider requests to view task assigned </li><li> System displays a list of task he is assigned, each with its task 
+requester username, title, status, and accepted bid. </li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
+| Qualities |  |
+| Related Artifacts | US 06.01.01 |
