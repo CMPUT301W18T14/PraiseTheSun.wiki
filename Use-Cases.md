@@ -294,8 +294,8 @@
 | Participating Actors | Task Provider |
 | Goal | List of task assigned made viewable  |
 | Trigger | Task Provider chooses the view task assigned option |
-| Preconditions | <ul><li>Task Provider is authenticated |
-| Postconditions | <ul><li>Task Provider views a list of task he is assigned</li> |
+| Preconditions | <ul><li>Task Provider is authenticated</li></ul> |
+| Postconditions | <ul><li>Task Provider views a list of task he is assigned</li></ul> |
 | Basic flow | <ol><li> Task Provider requests to view task assigned </li><li> System displays a list of task he is assigned, each with its task 
 requester username, title, status, and accepted bid. </li></ol>  |
 | Alternate flow |  |
@@ -308,11 +308,39 @@ requester username, title, status, and accepted bid. </li></ol>  |
 | Participating Actors | Task Requester |
 | Goal | List of task with status: Assigned  |
 | Trigger | Task Requester chooses the view task with status: assigned option |
-| Preconditions | <ul><li>Task Requester is authenticated |
-| Postconditions | <ul><li>Task Requester views a list of task with status: Assigned</li> |
+| Preconditions | <ul><li>Task Requester is authenticated</li></ul> |
+| Postconditions | <ul><li>Task Requester views a list of task with status: Assigned</li></ul> |
 | Basic flow | <ol><li> Task Requester request to view task with status: Assigned </li><li> System displays a lost of his task with status: Assigned,  each with its
 task provider username, title, status, and accepted bid. </li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
 | Qualities |  |
 | Related Artifacts | US 06.02.01 |
+
+| Use Case Name | Set status to Done |
+| --- | --- |
+| Participating Actors | Task Requester |
+| Goal | set task status to done |
+| Trigger | Task Requester chooses a Task and chooses the change status option
+and chooses done |
+| Preconditions | <ul><li>Task Requester is authenticated</li><li>There is a task with status: assigned</li></ul> |
+| Postconditions | <ul><li>Particular Task status is set to done</li></ul> |
+| Basic flow | <ol><li> Task requester request to view his list of task </li><li> Task requester picks a particular task </li><li> Task requester chooses the change status option </li><li> Task requester sets the task status to done </li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
+| Qualities |  |
+| Related Artifacts | US 07.01.01 |
+
+| Use Case Name | Set status to Requested |
+| --- | --- |
+| Participating Actors | Task Requester |
+| Goal | set task status to requested |
+| Trigger | Task Requester chooses a Task and chooses the change status option
+and chooses requested |
+| Preconditions | <ul><li>Task Requester is authenticated</li><li>There is a task with status: assigned</li></ul> |
+| Postconditions | <ul><li>Particular Task status is set to requested</li></ul> |
+| Basic flow | <ol><li> Task requester request to view his list of task </li><li> Task requester picks a particular task </li><li> Task requester chooses the change status option </li><li> Task requester sets the task status to requested </li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
+| Qualities |  |
+| Related Artifacts | US 07.02.01 |
