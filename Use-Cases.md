@@ -133,6 +133,7 @@
 | Alternate flow |  |
 | Exceptions | <ol start ="3"><li>Shows best previous bid<ol><li>Task provider is shown a bidding window with the best previous bid information to compare against</li></ol></li></ol> |
 | Qualities |  |
+| Related Artifacts | 05.01.01 |
 
 | Use Case Name | Task Provider Views List of Tasks |
 | --- | --- |
@@ -145,6 +146,7 @@
 | Alternate flow |  |
 | Exceptions | <ol start ="3"><li>Internet connection not found<ol><li>Task provider is shown previously loaded list of tasks</li></ol></li></ol> |
 | Qualities |  |
+| Related Artifacts | 05.02.01 |
 
 | Use Case Name | Task Requester Notified of Task Bids|
 | --- | --- |
@@ -157,6 +159,7 @@
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li>If Task provider is already within the app, the notification is shown in a corner<ol><li>Once clicked, the window showing the task and bid details is opened</li></ol></li></ol> |
 | Qualities |  |
+| Related Artifacts | 05.03.01 |
 
 | Use Case Name | Task Requester Views Tasks Bidded On|
 | --- | --- |
@@ -168,7 +171,7 @@
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relevant information shown</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li>If Task provider has no tasks or no bids on a task<ol><li>Once clicked on the prompt, a message pops up showing no bids or tasks, no window is changed</li></ol></li></ol> |
-| Qualities |  |
+| Qualities | 05.04.01 |
 
 | Use Case Name | Task Requester Views Bids On a Task|
 | --- | --- |
@@ -180,7 +183,7 @@
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relevant information shown</li><li>Task requester clicks on a task</li><li>A window with the list of bids, from best to worst, is displayed</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="4"><li>If the task has no bids<ol><li>Once clicked on the prompt, a message pops up showing no bids, no window is changed</li></ol></li></ol> |
-| Qualities |  |
+| Qualities | 05.05.01 and 05.04.01 |
 
 | Use Case Name | Task Requester Accepts a Bid On a Task|
 | --- | --- |
@@ -193,6 +196,7 @@
 | Alternate flow |  |
 | Exceptions | <ol start ="4"><li>If the accepted bid is removed<ol><li>User notified the bid is removed and asked to accept another bid</li></ol></li></ol> |
 | Qualities |  |
+| Related Artifacts | 05.06.01 |
 
 | Use Case Name | Task Requester Declines a Bid On a Task|
 | --- | --- |
@@ -205,6 +209,7 @@
 | Alternate flow |  |
 | Exceptions | </li></ol> |
 | Qualities |  |
+| Related Artifacts | 05.07.01 and 05.07.01 |
 
 | Use Case Name | Search for Available Tasks |
 | --- | --- |
