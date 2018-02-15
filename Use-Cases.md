@@ -1,30 +1,18 @@
-### TEMPLATE USE CASE
-| User Story NUMBER | |
-| --- | --- |
-| Use Case Name |  |
-| Participating Actors |  |
-| Goal |  |
-| Trigger |  |
-| Preconditions | <ul><li>item1</li><li>item2</li></ul> |
-| Postconditions | <ul><li>item1</li><li>item2</li></ul> |
-| Basic flow | <ol><li> </li><li> </li><li> </li><li> </li></ol>  |
-| Alternate flow |  |
-| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
-| Qualities |  |
-| Related Artifacts |  |
-
-| Use Case 1 | Authenticate |
+Use Case 1:  Authenticate
+| Category | Description |
 | --- | --- |
 | Participating Actors | User |
 | Goal | Verify the user’s credentials |
 | Trigger | System requires authentication |
 | Preconditions | <ul><li>User has an account</li></ul>|
 | Postconditions | <ul><li>User is authenticated and able to use the features of the app</li></ul> |
-| Basic flow | <ol><li>System prompts user to enter username and password</li><li>User enters username and password</li><li>System verifies that the credentials are valid</li><li>User is granted access to the application</li></ol>  |
+| Basic flow | <ol><li>System prompts user to enter username and password or to create an account</li><li>User enters username and password</li><li>System verifies that the credentials are valid</li><li>User is granted access to the application</li></ol>  |
 | Exceptions | <ol start="3"><li>Credentials are invalid<ol><li>System notifies user that the entered credentials are invalid</li><li>System returns to step 1</ol></li></ol> |
-| Related Artifacts | Create Account, US 03.01.01 |
+| Includes | Create Account |
+| Related Artifacts | US 03.01.01 |
 
-| Use Case 2 | Create Account |
+Use Case 2: Create Account
+| Category | Description |
 | --- | --- |
 | Participating Actors | User |
 | Goal | Create a unique display username and associated contact info for the user |
@@ -33,9 +21,10 @@
 | Postconditions | <ul><li>User has an account with a unique username and contact info associated with it</li></ul> |
 | Basic flow | <ol><li>System prompts user to enter username and password</li><li>User selects to create a new account</li><li>System prompts user to enter contact information and to create a new username and password</li><li>User provides the system with the requested information</li><li>System creates the account with the given credentials</li></ol> |
 | Exceptions | <ol start="4"><li>Username already in use<ol><li>System notifies user that the requested username is already in use and requests the user choose a different one.</li></ol></li></ol> |
-| Related Artifacts | Authenticate, US 03.01.01 |
+| Related Artifacts | US 03.01.01 |
 
-| Use Case 3 | Edit Profile |
+Use Case 3: Edit Profile
+| Category | Description |
 | --- | --- |
 | Participating Actors | User |
 | Goal | Change details in the users profile |
@@ -47,7 +36,8 @@
 | Exceptions | <ol start="3"><li>A value entered is invalid<ol><li>System notifies the user that the entered value was invalid</li><li>System returns to step 2</ol></li></ol> |
 | Related Artifacts | US 03.02.01 |
 
-| Use Case 4 | View User Contact Information |
+Use Case 4: View User Contact Info
+| Category | Description |
 | --- | --- |
 | Participating Actors | User |
 | Goal | Retrieve the contact information of a given username |
@@ -58,7 +48,8 @@
 | Exceptions | |
 | Related Artifacts | US 03.03.01 |
 
-| Use Case 5 | Add task |
+Use Case 5: Add Task
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task is added to the requester's tasks and the system's database  |
@@ -69,9 +60,10 @@
 | Alternate flow | |
 | Exceptions | <ol start="3"><li>If title and brief description are not filled<ol><li>System displays error</li><li>System returns to step 1</li></ol></li></ol> |
 | Qualities | Must be able to do this while offline |
-| Related Artifacts | US 01.01.01 US 02.02.01 US 08.01.01 |
+| Related Artifacts | US 01.01.01, US 02.02.01, US 08.01.01 |
 
-| Use Case 6 | View my tasks |
+Use Case 6: View My Tasks
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester views a list of his requested tasks with their titles and statuses |
@@ -82,9 +74,10 @@
 | Alternate flow |  |
 | Exceptions |  |
 | Qualities | Must be able to do this while offline |
-| Related Artifacts | US 01.02.01 US 08.01.01 |
+| Related Artifacts | US 01.02.01, US 08.01.01 |
 
-| Use Case 7 | Edit one of my tasks |
+Use Case 7: Edit One Of My Tasks
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester edits one of his tasks |
@@ -97,7 +90,8 @@
 | Qualities | Must be able to do this while offline |
 | Related Artifacts | US 01.03.01 US 08.01.01 |
 
-| Use Case 8 | Delete one of my tasks |
+Use Case 8: Delete One Of My Tasks
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester deletes one of his tasks |
@@ -110,7 +104,8 @@
 | Qualities | Must be able to do this while offline |
 | Related Artifacts | US 01.04.01 US 08.01.01 |
 
-| Use Case 9 | View Task Details |
+Use Case 9: View Task Details
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester or provider |
 | Goal | View the details for a given task |
@@ -122,7 +117,8 @@
 | Exceptions |  |
 | Related Artifacts | US 02.01.01 |
 
-| Use Case Name | Task Provider Bidding |
+Use Case 10: Make A Bid
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider |
 | Goal | To bid on a given task |
@@ -135,7 +131,8 @@
 | Qualities |  |
 | Related Artifacts | 05.01.01 |
 
-| Use Case Name | Task Provider Views List of Tasks |
+Use Case 11: Task Provider Views List Of Tasks
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider |
 | Goal | To view requested and bidded tasks |
@@ -148,7 +145,8 @@
 | Qualities |  |
 | Related Artifacts | 05.02.01 |
 
-| Use Case Name | Task Requester Notified of Task Bids|
+Use Case 12: Task Requester Notification
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester and Task Provider |
 | Goal | To notify task requester of a bid placed by a Task provider |
@@ -161,7 +159,8 @@
 | Qualities |  |
 | Related Artifacts | 05.03.01 |
 
-| Use Case Name | Task Requester Views Tasks Bidded On|
+Use Case 13: Task Requester Views Tasks Bidded On
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | To see the list of tasks requested by the Task requester for which there is a bid|
@@ -173,7 +172,8 @@
 | Exceptions | <ol start ="2"><li>If Task provider has no tasks or no bids on a task<ol><li>Once clicked on the prompt, a message pops up showing no bids or tasks, no window is changed</li></ol></li></ol> |
 | Qualities | 05.04.01 |
 
-| Use Case Name | Task Requester Views Bids On a Task|
+Use Case 14: Task Requester Views Bids on a Task
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | To see the list of bids on the request|
@@ -185,7 +185,8 @@
 | Exceptions | <ol start ="4"><li>If the task has no bids<ol><li>Once clicked on the prompt, a message pops up showing no bids, no window is changed</li></ol></li></ol> |
 | Qualities | 05.05.01 and 05.04.01 |
 
-| Use Case Name | Task Requester Accepts a Bid On a Task|
+Use Case 15: Task Requester Accepts Bid on a Task
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | To see the list of bids on the request|
@@ -198,7 +199,8 @@
 | Qualities |  |
 | Related Artifacts | 05.06.01 |
 
-| Use Case Name | Task Requester Declines a Bid On a Task|
+Use Case 16: Task Requester Declines Bid
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | To remove a bid on a task|
@@ -211,7 +213,8 @@
 | Qualities |  |
 | Related Artifacts | 05.07.01 and 05.07.01 |
 
-| Use Case Name | Search for Available Tasks |
+Use Case 17: Search for Available Tasks
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider |
 | Goal | Find Available Tasks (Status either Requested or Bidded) that match with the Task Providers Keyword Query |
@@ -224,7 +227,8 @@
 | Qualities |  |
 | Related Artifacts | US 04.01.01 and 04.01.02|
 
-| Use Case Name | Add Task Photograph |
+Use Case 18: Add Task Photograph
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester attaches one or more photographs as a viewable detail of a task |
@@ -237,7 +241,8 @@
 | Qualities |  |
 | Related Artifacts | US 01.01.01 and 01.03.01|
 
-| Use Case Name | View Task Photograph |
+Use Case 19: View Task Photograph
+| Category | Description |
 | --- | --- |
 | Participating Actors | <ul><li> Task requester </li><li> Task provider </li></ul>|
 | Goal | View the photograph that is attached to the task that is currently being viewed |
@@ -250,7 +255,8 @@
 | Qualities |  |
 | Related Artifacts | US 02.01.01|
 
-| Use Case Name | GeoLocation Set |
+Use Case 20: Geolocation Set
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | To add a geographical location as a viewable detail of the requester's task |
@@ -263,7 +269,8 @@
 | Qualities |  |
 | Related Artifacts | US 01.01.01 and 01.03.01|
 
-| Use Case Name | GeoLocation View |
+Use Case 21: Geolocation View
+| Category | Description |
 | --- | --- |
 | Participating Actors | <ul><li> Task Provider </li><li> Task Requester </li></ul>|
 | Goal | User can view the geo location on a map for the currently selected task |
@@ -276,7 +283,8 @@
 | Qualities |  |
 | Related Artifacts | US 02.01.01|
 
-| Use Case Name | GeoLocation Nearby |
+Use Case 22: Geolocation Nearby
+| Category | Description |
 | --- | --- |
 | Participating Actors | <ul><li> Task Provider </li></ul>|
 | Goal | User can view a map with all the geo location positions and status of tasks within 5km from your location  |
@@ -289,58 +297,58 @@
 | Qualities |  |
 | Related Artifacts | |
 
-| Use Case Name | View Task Assigned |
+Use Case 23: View Task Assigned
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider |
 | Goal | List of task assigned made viewable  |
 | Trigger | Task Provider chooses the view task assigned option |
 | Preconditions | <ul><li>Task Provider is authenticated</li></ul> |
 | Postconditions | <ul><li>Task Provider views a list of task he is assigned</li></ul> |
-| Basic flow | <ol><li> Task Provider requests to view task assigned </li><li> System displays a list of task he is assigned, each with its task 
-requester username, title, status, and accepted bid. </li></ol>  |
+| Basic flow | <ol><li> Task Provider requests to view task assigned </li><li> System displays a list of task he is assigned, each with its task requester username, title, status, and accepted bid. </li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
+| Exceptions | |
 | Qualities |  |
 | Related Artifacts | US 06.01.01 |
 
-| Use Case Name | View Task with status: Assigned |
+Use Case 24: View Task with Status Assigned
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task Requester |
 | Goal | List of task with status: Assigned  |
 | Trigger | Task Requester chooses the view task with status: assigned option |
 | Preconditions | <ul><li>Task Requester is authenticated</li></ul> |
 | Postconditions | <ul><li>Task Requester views a list of task with status: Assigned</li></ul> |
-| Basic flow | <ol><li> Task Requester request to view task with status: Assigned </li><li> System displays a lost of his task with status: Assigned,  each with its
-task provider username, title, status, and accepted bid. </li></ol>  |
+| Basic flow | <ol><li> Task Requester request to view task with status: Assigned </li><li> System displays a lost of his task with status: Assigned,  each with its task provider username, title, status, and accepted bid. </li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
+| Exceptions |  |
 | Qualities |  |
 | Related Artifacts | US 06.02.01 |
 
-| Use Case Name | Set status to Done |
+Use Case 25: Set Task Status to Done
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task Requester |
 | Goal | set task status to done |
-| Trigger | Task Requester chooses a Task and chooses the change status option
-and chooses done |
+| Trigger | Task Requester chooses a Task and chooses the change status option and chooses done |
 | Preconditions | <ul><li>Task Requester is authenticated</li><li>There is a task with status: assigned</li></ul> |
 | Postconditions | <ul><li>Particular Task status is set to done</li></ul> |
 | Basic flow | <ol><li> Task requester request to view his list of task </li><li> Task requester picks a particular task </li><li> Task requester chooses the change status option </li><li> Task requester sets the task status to done </li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
+| Exceptions |  |
 | Qualities |  |
 | Related Artifacts | US 07.01.01 |
 
-| Use Case Name | Set status to Requested |
+Use Case 26: Set Task Status to Requested
+| Category | Description |
 | --- | --- |
 | Participating Actors | Task Requester |
 | Goal | set task status to requested |
-| Trigger | Task Requester chooses a Task and chooses the change status option
-and chooses requested |
+| Trigger | Task Requester chooses a Task and chooses the change status option and chooses requested |
 | Preconditions | <ul><li>Task Requester is authenticated</li><li>There is a task with status: assigned</li></ul> |
 | Postconditions | <ul><li>Particular Task status is set to requested</li></ul> |
 | Basic flow | <ol><li> Task requester request to view his list of task </li><li> Task requester picks a particular task </li><li> Task requester chooses the change status option </li><li> Task requester sets the task status to requested </li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="2"><li> <ol><li> </li><li> </li></ol></li></ol> |
+| Exceptions |  |
 | Qualities |  |
 | Related Artifacts | US 07.02.01 |
