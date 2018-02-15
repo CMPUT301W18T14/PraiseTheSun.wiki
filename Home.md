@@ -9,6 +9,14 @@ ______             _           _____  _            _____                _    _  
 </pre>
 :sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny:
 
+The team consists of:
+* Chase Buhler (cmbuhler)
+* Imtihan Ahmed (imtihan)
+* Thomas Lafrance (tlafranc)
+* Stephen Packer (spacker)
+* Ryan Romano (rromano)
+* Alden Tan (aet)
+
 # Project Part 2
 1. [[Glossary|Glossary]]
 2. [[Release Planning|Release Plan]]
