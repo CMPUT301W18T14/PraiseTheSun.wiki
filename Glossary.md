@@ -18,7 +18,7 @@
 * ebay
 * Ammazon MechanicalTurk
 
-**LISCENCE**
+**LICENSE**
 
 Copyright 2018 Chase Buhler, Imtihan Ahmed, Thomas Lafrance, Ryan Romano, Stephen Packer, Alden Emerson Ern Tan
 
