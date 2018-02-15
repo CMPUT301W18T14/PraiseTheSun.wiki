@@ -228,7 +228,7 @@ Use Case 16: Task Requester Declines Bid
 | Alternate flow |  |
 | Exceptions | </li></ol> |
 | Qualities |  |
-| Related Artifacts | 05.07.01 and 05.07.01 |
+| Related Artifacts | 05.07.01 |
 
 Use Case 17: Search for Available Tasks
 
@@ -243,7 +243,7 @@ Use Case 17: Search for Available Tasks
 | Alternate flow |  |
 | Exceptions | <ol start ="3"><li> No Tasks found that match the Task Providers submitted Keywords <ol><li> Device notifys the Task Provider that no Tasks were found and suggests the use of new Keywords </li><li> Device returns to step 1 </li></ol></li></ol> <ol start ="3"><li> Search Query fails <ol><li> Device notifys the Task Provider that the search has Failed </li><li> Device returns to step 1 </li></ol>|
 | Qualities |  |
-| Related Artifacts | US 04.01.01 and 04.01.02|
+| Related Artifacts | US 04.01.01 and 04.02.01 |
 
 Use Case 18: Add Task Photograph
 
@@ -258,7 +258,7 @@ Use Case 18: Add Task Photograph
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li> Photograph being added is larger than 65535 bytes <ol><li> System notifies the task requester that there photograph being added exceeds the maximum size allowed </li><li> Device returns to the  task detail editing </li></ol> |
 | Qualities |  |
-| Related Artifacts | US 01.01.01 and 01.03.01|
+| Related Artifacts | US 09.01.01 and 09.03.01|
 
 Use Case 19: View Task Photograph
 
@@ -273,7 +273,7 @@ Use Case 19: View Task Photograph
 | Alternate flow |  |
 | Exceptions | <ol start="2"><li>Task has no photographs to view <ol><li>System does not offer the user the ability to view a photograph </li></ol> | |
 | Qualities |  |
-| Related Artifacts | US 02.01.01|
+| Related Artifacts | US 09.02.01|
 
 Use Case 20: Geolocation Set
 
@@ -288,7 +288,7 @@ Use Case 20: Geolocation Set
 | Alternate flow |  |
 | Exceptions |  |
 | Qualities |  |
-| Related Artifacts | US 01.01.01 and 01.03.01|
+| Related Artifacts | US 10.01.01 |
 
 Use Case 21: Geolocation View
 
@@ -303,7 +303,7 @@ Use Case 21: Geolocation View
 | Alternate flow |  |
 | Exceptions | <ol start="2"><li>Task has no geo location data to view <ol><li>System does not offer the user the ability to view the geo location information on a map </li></ol> | |
 | Qualities |  |
-| Related Artifacts | US 02.01.01|
+| Related Artifacts | US 10.02.01|
 
 Use Case 22: Geolocation Nearby
 
@@ -318,7 +318,7 @@ Use Case 22: Geolocation Nearby
 | Alternate flow |  |
 | Exceptions | <ol start="2"><li>There are no tasks within 5km <ol><li> System notifies the task provider that there are no tasks within 5km this and returns them to their previous action </li></ol></li></ol><ol start="3"><li>The user's location is not available to the system<ol><li> System notifies the user their location is unavailable and returns the user to their previous action </li></ol></li></ol> |
 | Qualities |  |
-| Related Artifacts | |
+| Related Artifacts | US 10.03.01 |
 
 Use Case 23: View Task Assigned
 
