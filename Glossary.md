@@ -20,7 +20,7 @@
 
 **LISCENCE**
 
-Copyright 2018 CMPUT301W18T14
+Copyright 2018 Chase Buhler, Imtihan Ahmed, Thomas Lafrance, Ryan Romano, Stephen Packer, Alden Emerson Ern Tan
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
