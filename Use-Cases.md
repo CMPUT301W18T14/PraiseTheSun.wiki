@@ -1,4 +1,5 @@
 Use Case 1:  Authenticate
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | User |
@@ -12,6 +13,7 @@ Use Case 1:  Authenticate
 | Related Artifacts | US 03.01.01 |
 
 Use Case 2: Create Account
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | User |
@@ -24,6 +26,7 @@ Use Case 2: Create Account
 | Related Artifacts | US 03.01.01 |
 
 Use Case 3: Edit Profile
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | User |
@@ -37,6 +40,7 @@ Use Case 3: Edit Profile
 | Related Artifacts | US 03.02.01 |
 
 Use Case 4: View User Contact Info
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | User |
@@ -49,6 +53,7 @@ Use Case 4: View User Contact Info
 | Related Artifacts | US 03.03.01 |
 
 Use Case 5: Add Task
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -63,6 +68,7 @@ Use Case 5: Add Task
 | Related Artifacts | US 01.01.01, US 02.02.01, US 08.01.01 |
 
 Use Case 6: View My Tasks
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -77,6 +83,7 @@ Use Case 6: View My Tasks
 | Related Artifacts | US 01.02.01, US 08.01.01 |
 
 Use Case 7: Edit One Of My Tasks
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -91,6 +98,7 @@ Use Case 7: Edit One Of My Tasks
 | Related Artifacts | US 01.03.01 US 08.01.01 |
 
 Use Case 8: Delete One Of My Tasks
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -105,6 +113,7 @@ Use Case 8: Delete One Of My Tasks
 | Related Artifacts | US 01.04.01 US 08.01.01 |
 
 Use Case 9: View Task Details
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester or provider |
@@ -118,6 +127,7 @@ Use Case 9: View Task Details
 | Related Artifacts | US 02.01.01 |
 
 Use Case 10: Make A Bid
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider |
@@ -132,6 +142,7 @@ Use Case 10: Make A Bid
 | Related Artifacts | 05.01.01 |
 
 Use Case 11: Task Provider Views List Of Tasks
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider |
@@ -146,6 +157,7 @@ Use Case 11: Task Provider Views List Of Tasks
 | Related Artifacts | 05.02.01 |
 
 Use Case 12: Task Requester Notification
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester and Task Provider |
@@ -160,6 +172,7 @@ Use Case 12: Task Requester Notification
 | Related Artifacts | 05.03.01 |
 
 Use Case 13: Task Requester Views Tasks Bidded On
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -173,6 +186,7 @@ Use Case 13: Task Requester Views Tasks Bidded On
 | Qualities | 05.04.01 |
 
 Use Case 14: Task Requester Views Bids on a Task
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -186,6 +200,7 @@ Use Case 14: Task Requester Views Bids on a Task
 | Qualities | 05.05.01 and 05.04.01 |
 
 Use Case 15: Task Requester Accepts Bid on a Task
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -200,6 +215,7 @@ Use Case 15: Task Requester Accepts Bid on a Task
 | Related Artifacts | 05.06.01 |
 
 Use Case 16: Task Requester Declines Bid
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -214,6 +230,7 @@ Use Case 16: Task Requester Declines Bid
 | Related Artifacts | 05.07.01 and 05.07.01 |
 
 Use Case 17: Search for Available Tasks
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider |
@@ -228,6 +245,7 @@ Use Case 17: Search for Available Tasks
 | Related Artifacts | US 04.01.01 and 04.01.02|
 
 Use Case 18: Add Task Photograph
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -242,6 +260,7 @@ Use Case 18: Add Task Photograph
 | Related Artifacts | US 01.01.01 and 01.03.01|
 
 Use Case 19: View Task Photograph
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | <ul><li> Task requester </li><li> Task provider </li></ul>|
@@ -256,6 +275,7 @@ Use Case 19: View Task Photograph
 | Related Artifacts | US 02.01.01|
 
 Use Case 20: Geolocation Set
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
@@ -270,6 +290,7 @@ Use Case 20: Geolocation Set
 | Related Artifacts | US 01.01.01 and 01.03.01|
 
 Use Case 21: Geolocation View
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | <ul><li> Task Provider </li><li> Task Requester </li></ul>|
@@ -284,6 +305,7 @@ Use Case 21: Geolocation View
 | Related Artifacts | US 02.01.01|
 
 Use Case 22: Geolocation Nearby
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | <ul><li> Task Provider </li></ul>|
@@ -298,6 +320,7 @@ Use Case 22: Geolocation Nearby
 | Related Artifacts | |
 
 Use Case 23: View Task Assigned
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider |
@@ -312,6 +335,7 @@ Use Case 23: View Task Assigned
 | Related Artifacts | US 06.01.01 |
 
 Use Case 24: View Task with Status Assigned
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Requester |
@@ -326,6 +350,7 @@ Use Case 24: View Task with Status Assigned
 | Related Artifacts | US 06.02.01 |
 
 Use Case 25: Set Task Status to Done
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Requester |
@@ -340,6 +365,7 @@ Use Case 25: Set Task Status to Done
 | Related Artifacts | US 07.01.01 |
 
 Use Case 26: Set Task Status to Requested
+
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Requester |
