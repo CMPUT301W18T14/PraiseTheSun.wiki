@@ -133,11 +133,11 @@ Use Case 10: Make A Bid
 | Participating Actors | Task Provider |
 | Goal | To bid on a given task |
 | Trigger | On a task window, the Task Provider presses the bid button |
-| Preconditions | <ul><li>Task provider on the task requested list window</li><li>Task is biddable</li></ul> |
+| Preconditions | <ul><li>Task provider authenticated able to view tasks</li><li>Task is biddable</li></ul> |
 | Postconditions | <ul><li>On success, the bid is placed on the task</li></ul> |
-| Basic flow | <ol><li>Task provider scrolls the task requested list until they find one of interest</li><li>They click on the task, and a windows pops up with more details, such as whether it is requested or bidded</li><li>If the Task Provider finds the task compatible, they can click the bid button to initiate bidding</li><li>The bidding window pops up, prompting the user to input the amount they would like to bid, and to provide a small comment about why they would be a good fit</li></ol>  |
+| Basic flow | <ol><li>Task provider finds a task that they want to bid on</li><li>Once the task is selected, the user is able to view more details on the task, such as other bids, and initiate bidding</li><li>They must provide the bid amount, and once placed, the task is updated with their bid</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="3"><li>Shows best previous bid<ol><li>Task provider is shown a bidding window with the best previous bid information to compare against</li></ol></li></ol> |
+| Exceptions | <ol start ="2"><li>Shows best previous bid<ol><li>Task provider is shown a bidding window with the best previous bid information to compare against</li></ol></li></ol> |
 | Qualities |  |
 | Related Artifacts | 05.01.01 |
 
@@ -148,11 +148,11 @@ Use Case 11: Task Provider Views List Of Tasks
 | Participating Actors | Task Provider |
 | Goal | To view requested and bidded tasks |
 | Trigger | On main window, the Task Provider presses the view tasks button |
-| Preconditions | <ul><li>Task provider authenticated and logged in</li><li>The device is connected to the internet to update list of tasks</li></ul> |
-| Postconditions | <ul><li>On success, task provider is displayed the list of tasks with the requester username, title, status, lowest bid so far, and the Task provider's bid if placed.</li></ul> |
-| Basic flow | <ol><li>Task provider is logged in to the device</li><li>They click on the view task, and the window is changed to show an updated list of tasks</li><li>The Task Provider can look through the list of tasks by scrolling</li></ol>  |
+| Preconditions | <ul><li>Task provider authenticated and logged in</li><li>The device is connected to the internet to update available tasks</li></ul> |
+| Postconditions | <ul><li>On success, task provider can view tasks with the requester's username, title, status, lowest bid so far, and the Task provider's bid if placed.</li></ul> |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider declares they would like to view their tasks</li><li> System shows the information asked by the task provider</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="3"><li>Internet connection not found<ol><li>Task provider is shown previously loaded list of tasks</li></ol></li></ol> |
+| Exceptions | <ol start ="3"><li>If system unable to update tasksTask provider is shown previously loaded list of tasks</li></ol></li></ol> |
 | Qualities |  |
 | Related Artifacts | 05.02.01 |
 
@@ -163,11 +163,11 @@ Use Case 12: Task Requester Notification
 | Participating Actors | Task requester and Task Provider |
 | Goal | To notify task requester of a bid placed by a Task provider |
 | Trigger | When a Task provider successfully bids on a task by the task requester |
-| Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li></ul> |
+| Preconditions | <ul><li>Task requester authenticated</li><li>The device is connected to the internet</li></ul> |
 | Postconditions | <ul><li>Notification about a bid is shown to the Task provider in a window</li></ul> |
-| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Notification of a new bid is shown on the device</li><li>Once task provider clicks on the notification, a window showing the task and bid details is opened</li></ol>  |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Notification of a new bid is shown on the device</li><li>Once task provider addresses the notification, the system shows the details of the task bidded on</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="2"><li>If Task provider is already within the app, the notification is shown in a corner<ol><li>Once clicked, the window showing the task and bid details is opened</li></ol></li></ol> |
+| Exceptions | <ol start ="2"><li></li></ol></li></ol> |
 | Qualities |  |
 | Related Artifacts | 05.03.01 |
 
@@ -183,7 +183,8 @@ Use Case 13: Task Requester Views Tasks Bidded On
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relevant information shown</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li>If Task provider has no tasks or no bids on a task<ol><li>Once clicked on the prompt, a message pops up showing no bids or tasks, no window is changed</li></ol></li></ol> |
-| Qualities | 05.04.01 |
+| Qualities |  |
+| Related Artifacts | 05.04.01 |
 
 Use Case 14: Task Requester Views Bids on a Task
 
@@ -193,10 +194,10 @@ Use Case 14: Task Requester Views Bids on a Task
 | Goal | To see the list of bids on the request|
 | Trigger | Task requester clicks on a task owned by the requester |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
-| Postconditions | <ul><li>The list of bids on the task, with the name, price, and comment of the bid shown</li></ul> |
-| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider clicks on view bidded tasks</li><li>A window with the list of tasks bidded on opens with the relevant information shown</li><li>Task requester clicks on a task</li><li>A window with the list of bids, from best to worst, is displayed</li></ol>  |
+| Postconditions | <ul><li>The bids on the task, with the name, price, and comment of the bid shown</li></ul> |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider requests to view bids on a given task</li><li>System displays the bids with relevant information such as amount and bidder name</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="4"><li>If the task has no bids<ol><li>Once clicked on the prompt, a message pops up showing no bids, no window is changed</li></ol></li></ol> |
+| Exceptions | <ol start ="3"><li>If the task has no bids<ol><li>The user is notified there are no bids</li></ol></li></ol> |
 | Qualities | 05.05.01 and 05.04.01 |
 
 Use Case 15: Task Requester Accepts Bid on a Task
@@ -208,7 +209,7 @@ Use Case 15: Task Requester Accepts Bid on a Task
 | Trigger | Task requester clicks on a bid placed on the task |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
 | Postconditions | <ul><li>The bid is accepted, no new bids will show, and the task will no longer be visible in the list of tasks for task providers</li></ul> |
-| Basic flow | <ol><li>Task requester is logged in to the device and on the page with the list of bids for a task</li><li>Task requester clicks on a bid</li><li>Task provider clicks on accept bid</li><li>Bid is accepted, other bids are removed from the task</li><li>The task requester is returned to the task page where the task status is changed to in-progress</li></ol>  |
+| Basic flow | <ol><li>Task requester is logged in to the device and able to view bids of a given task</li><li>Task requester selects the bid they prefer to accept</li><li>Once bid is accepted, other bids are removed from the task</li><li>The task requester is returned to the task and the task is updated to in-progress</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="4"><li>If the accepted bid is removed<ol><li>User notified the bid is removed and asked to accept another bid</li></ol></li></ol> |
 | Qualities |  |
@@ -223,7 +224,7 @@ Use Case 16: Task Requester Declines Bid
 | Trigger | Task requester clicks on decline on a bid placed on the task |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
 | Postconditions | <ul><li>The bid is rejected, will be removed from the list of bids and the bid's task provider will be notified</li></ul> |
-| Basic flow | <ol><li>Task provider is logged in to the device and on the page with the list of bids for a task</li><li>Task provider clicks on a bid</li><li>Task provider clicks on reject bid</li><li>Bid is rejected, removed from the list of bids</li></ol>  |
+| Basic flow | <ol><li>Task provider is logged in to the device and able to view the bids of a given task</li><li>Task provider selects a bid to remove</li><li>Once bid is rejected, removed from the list of bids</li></ol>  |
 | Alternate flow |  |
 | Exceptions | </li></ol> |
 | Qualities |  |
