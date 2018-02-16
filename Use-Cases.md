@@ -342,13 +342,12 @@ Use Case 23: View Task Assigned to Me
 | --- | --- |
 | Participating Actors | Task Provider |
 | Goal | Task provider views a list of tasks that are assigned to him |
-| Trigger | Task Provider chooses the view task assigned option |
+| Trigger | Task Provider chooses the option to view tasks assigned to him |
 | Preconditions | <ul><li>Task Provider is authenticated</li></ul> |
 | Postconditions | <ul><li>Task Provider views a list of task he is assigned</li></ul> |
 | Basic flow | <ol><li> Task Provider requests to view task assigned </li><li>System displays a list of task he is assigned, each with its task requester username, title, status, and accepted bid. </li></ol>  |
 | Alternate flow |  |
 | Exceptions | |
-| Qualities |  |
 | Related Artifacts | US 06.01.01 |
 
 Use Case 24: View Tasks of Mine with Status Assigned
@@ -356,14 +355,13 @@ Use Case 24: View Tasks of Mine with Status Assigned
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Requester |
-| Goal | List of task with status: Assigned  |
-| Trigger | Task Requester chooses the view task with status: assigned option |
+| Goal | Task requester views a list of his tasks have status assigned  |
+| Trigger | Task Requester chooses the option to view his tasks that have status assigned |
 | Preconditions | <ul><li>Task Requester is authenticated</li></ul> |
 | Postconditions | <ul><li>Task Requester views a list of task with status: Assigned</li></ul> |
-| Basic flow | <ol><li> Task Requester request to view task with status: Assigned </li><li> System displays a lost of his task with status: Assigned,  each with its task provider username, title, status, and accepted bid. </li></ol>  |
+| Basic flow | <ol><li> Task Requester request to view his tasks with status "Assigned" </li><li> System displays his tasks with status "Assigned",  each with its task provider username, title, status, and accepted bid. </li></ol>  |
 | Alternate flow |  |
 | Exceptions |  |
-| Qualities |  |
 | Related Artifacts | US 06.02.01 |
 
 Use Case 25: Change Status for One of My Tasks
