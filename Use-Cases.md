@@ -411,7 +411,9 @@ Use Case 26: Set Task Status to Requested
 | Related Artifacts | US 07.02.01 |
 -->
 
-Use Case 26: Wow Factor
+**Wow Factor**\
+After a task has been successfully completed, the task provider and task requester
+Use Case 26: Preferred User
 
 | Category | Description |
 | --- | --- |
