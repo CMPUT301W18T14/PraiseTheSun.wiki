@@ -4,6 +4,12 @@ Release Planning
 
 <!-- Code retrieved from https://github.com/CMPUT301F15T05/cuddly-quack/wiki/Release-Planning/_edit on 2018-02-15 -->
 
+<object data="https://raw.githubusercontent.com/CMPUT301W18T14/PraiseTheSun/master/doc/ReleasePlan.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="https://raw.githubusercontent.com/CMPUT301W18T14/PraiseTheSun/master/doc/ReleasePlan.pdf">
+        This browser does not support PDFs. Please download the PDF to view it: <a href="http://yoursite.com/the.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
+
 <!--
 **Project Part 4:**  
 Task Basics (US 1, 2, 3, 4)  
