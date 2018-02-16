@@ -8,6 +8,10 @@ ______             _           _____  _            _____                _    _  
 \_|   |_|   \__,_||_||___/ \___|\_/  |_| |_| \___|\____/  \__,_||_| |_| \/  \/ |_||_|\_\|_|
 </pre>
 :sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny::sunny:
+![](https://github.com/CMPUT301W18T14/PraiseTheSun/blob/master/doc/sun_bro_by_ravingcrab-d89ohjs.png)
+Picture Credits: ravingcrab of DeviantArt
+
+
 
 The team consists of:
 * Chase Buhler (cmbuhler)
