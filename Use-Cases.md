@@ -168,7 +168,7 @@ Use Case 11: Task Provider Views List Of Tasks
 | Postconditions | <ul><li>On success, task provider can view tasks with the requester's username, title, status, lowest bid so far, and the Task provider's bid if placed.</li></ul> |
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider declares they would like to view their tasks</li><li> System shows the information asked by the task provider</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="3"><li>If system unable to update tasksTask provider is shown previously loaded list of tasks</li></ol></li></ol> |
+| Exceptions | <ol start ="3"><li>System unable to update tasks<ol><li>Task provider is shown previously loaded list of tasks</li></ol></li></ol> |
 | Qualities |  |
 | Related Artifacts | 05.02.01 |
 
@@ -183,7 +183,7 @@ Use Case 12: Task Requester Notification
 | Postconditions | <ul><li>Notification about a bid is shown to the Task provider in a window</li></ul> |
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Notification of a new bid is shown on the device</li><li>Once task provider addresses the notification, the system shows the details of the task bidded on</li></ol>  |
 | Alternate flow |  |
-| Exceptions | <ol start ="2"><li></li></ol></li></ol> |
+| Exceptions |  |
 | Qualities |  |
 | Related Artifacts | 05.03.01 |
 
@@ -193,7 +193,7 @@ Use Case 13: Task Requester Views Tasks Bidded On
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | To see the list of tasks requested by the Task requester for which there is a bid|
-| Trigger | Task requester clicks on a button to view bidded tasks |
+| Trigger | Task requester requests to view bidded tasks |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester has at least one bidded task</li></ul> |
 | Postconditions | <ul><li>List of tasks bidded on, with information about the number of bids and best bid prices</li></ul> |
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider requests to view bidded tasks</li><li>The system displays tasks bidded on with relevant information such as best bid</li></ol>  |
