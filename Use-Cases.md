@@ -418,7 +418,7 @@ Use Case 26: Preferred User
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider and Task Requestor |
-| Goal | Rate the quality of service provided and the authenticity of the task posting?  |
+| Goal | Rate the quality of service provided and the authenticity of the task posting  |
 | Trigger | A Tasks status changes from Assigned to Done |
 | Preconditions | <ul><li>Task requester and provider authenticated and logged in to the app</li><li>Task requestor has a task assigned to a Task provider</li></ul>|
 | Postconditions | <ul><li>The Task Provider and Task Requestor recieve a rating from one another </li></ul> |
