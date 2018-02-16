@@ -148,7 +148,7 @@ Use Case 10: Make A Bid
 | --- | --- |
 | Participating Actors | Task Provider |
 | Goal | To bid on a given task |
-| Trigger | On a task window, the Task Provider presses the bid button |
+| Trigger | On a task window, the Task Provider selects the bid option |
 | Preconditions | <ul><li>Task provider authenticated able to view tasks</li><li>Task is biddable</li></ul> |
 | Postconditions | <ul><li>On success, the bid is placed on the task</li></ul> |
 | Basic flow | <ol><li>Task provider finds a task that they want to bid on</li><li>Once the task is selected, the user is able to view more details on the task, such as other bids, and initiate bidding</li><li>They must provide the bid amount, and once placed, the task is updated with their bid</li></ol>  |
@@ -163,7 +163,7 @@ Use Case 11: Task Provider Views List Of Tasks
 | --- | --- |
 | Participating Actors | Task Provider |
 | Goal | To view requested and bidded tasks |
-| Trigger | On main window, the Task Provider presses the view tasks button |
+| Trigger | On main window, the Task Provider requests to view tasks|
 | Preconditions | <ul><li>Task provider authenticated and logged in</li><li>The device is connected to the internet to update available tasks</li></ul> |
 | Postconditions | <ul><li>On success, task provider can view tasks with the requester's username, title, status, lowest bid so far, and the Task provider's bid if placed.</li></ul> |
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider declares they would like to view their tasks</li><li> System shows the information asked by the task provider</li></ol>  |
@@ -253,7 +253,7 @@ Use Case 17: Search for Available Tasks
 | Participating Actors | Task Provider |
 | Goal | Find Available Tasks (Status either Requested or Bidded) that match with the Task Providers Keyword Query |
 | Trigger | Task Provider chooses the Search Option |
-| Preconditions | <ul><li>Task provider is authenticated</li><li>The device is connected to the internet</li></ul> |
+| Preconditions | <ul><li>Task provider is authenticated and logged into app</li><li>The device is connected to the internet</li></ul> |
 | Postconditions | <ul><li>On Success, Matching Tasks are displayed </li></ul> |
 | Basic flow | <ol><li> Device prompts Task Provider to enter Keywords</li><li> Task Provider submits Keywords</li><li>  Device lists matching Tasks with relevant information including the Task's title, status, lowest bid so far (if any) and the username of the Task Requester who requested the Task</li></ol>  |
 | Alternate flow |  |
