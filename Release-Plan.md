@@ -1,6 +1,6 @@
 Release Planning
 
-![](https://raw.githubusercontent.com/CMPUT301W18T14/PraiseTheSun/master/doc/ReleasePlan.xlsx)
+![](https://github.com/CMPUT301W18T14/PraiseTheSun/blob/master/doc/ReleasePlan.xlsx)
 
 <!-- Code retrieved from https://github.com/CMPUT301F15T05/cuddly-quack/wiki/Release-Planning/_edit on 2018-02-15 -->
 
