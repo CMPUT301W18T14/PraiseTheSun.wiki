@@ -375,7 +375,7 @@ Use Case 25: Change Status for One of My Tasks
 | Trigger | Task Requester chooses the change status option |
 | Preconditions | <ul><li>Task Requester is authenticated</li><li>There is a task with status assigned</li></ul> |
 | Postconditions | <ul><li>A task that had status assigned is now set to done or requested</li></ul> |
-| Basic flow | <ol><li>System displays tasks with status assigned</li><li>Task requester picks a particular task</li><li>System displays information of task including the status</li><li>Task requester chooses the change status option</li><li>Task requester sets the task status to done or requested</li></ol>  |
+| Basic flow | <ol><li>System displays tasks with status assigned</li><li>Task requester picks a particular task</li><li>System displays information of task</li><li>Task requester chooses the change status option</li><li>Task requester sets the task status to done or requested</li></ol>  |
 | Alternate flow |  |
 | Exceptions |  |
 | Related Artifacts | US 07.01.01, US 07.02.01 |
