@@ -412,7 +412,7 @@ Use Case 26: Set Task Status to Requested
 -->
 
 **Wow Factor**\
-After a task has been successfully completed, the task provider and task requester
+After a task has been successfully completed, the task provider and task requester rate the transaction.\
 Use Case 26: Preferred User
 
 | Category | Description |
