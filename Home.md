@@ -18,10 +18,10 @@ The team consists of:
 * Alden Tan (aet)
 
 # Project Part 2
-1. [[Glossary|Glossary]]
+1. [[Use Cases|Use Cases]]
 2. [[Release Planning|Release Plan]]
 3. [[User Interface Mockup and Storyboard|UI Mockup]]
-4. [[Use Cases|Use Cases]]
+4. [[Glossary and Information Sources|Glossary]]
 
 # Project Part 3
 
