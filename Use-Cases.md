@@ -417,12 +417,14 @@ Use Case 26: Preferred User
 
 | Category | Description |
 | --- | --- |
-| Participating Actors | |
-| Goal |  |
-| Trigger |  |
-| Preconditions | <ul><li></li></ul>|
-| Postconditions | <ul><li></li></ul> |
-| Basic flow | <ol><li></li><li></li><li></li><li></li></ol>  |
-| Exceptions | <ol start="3"><li><ol><li></li><li></ol></li></ol> |
+| Participating Actors | Task Provider and Task Requestor |
+| Goal | Rate the quality of service provided and the authenticity of the task posting?  |
+| Trigger | A Tasks status changes from Assigned to Done |
+| Preconditions | <ul><li>Task requester and provider authenticated and logged in to the app</li><li>Task requestor has a task assigned to a Task provider</li></ul>|
+| Postconditions | <ul><li>The Task Provider and Task Requestor recieve a rating from one another </li></ul> |
+| Basic flow | <ol><li>Upon task completion, the system prompts both parties to rate one another via a notification </li><li>Task provider/requestor choose a rating and submit</li><li>System registers the ratings and saves them to the respective profiles</li></ol>  |
+| Alternate flow |  |
+| Exceptions | <ol start="2"><li> One or Both Users decline to provide a rating <ol><li> System will save any rating it can, if any exsists</li></ol> |
+| Qualities | A Task provider or requestor can gain a perferred status associated with thier profile if the average of thier recent ratings is above a threshold value |
 | Includes |  |
 | Related Artifacts |  |
