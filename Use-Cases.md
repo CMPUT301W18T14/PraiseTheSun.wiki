@@ -1,3 +1,19 @@
+<!-- TEMPLATE
+Use Case NUMBER:  USE CASE NAME
+
+| Category | Description |
+| --- | --- |
+| Participating Actors | |
+| Goal |  |
+| Trigger |  |
+| Preconditions | <ul><li></li></ul>|
+| Postconditions | <ul><li></li></ul> |
+| Basic flow | <ol><li></li><li></li><li></li><li></li></ol>  |
+| Exceptions | <ol start="3"><li><ol><li></li><li></ol></li></ol> |
+| Includes |  |
+| Related Artifacts |  |
+-->
+
 Use Case 1:  Authenticate
 
 | Category | Description |
@@ -379,3 +395,17 @@ Use Case 26: Set Task Status to Requested
 | Exceptions |  |
 | Qualities |  |
 | Related Artifacts | US 07.02.01 |
+
+Use Case 27: Wow Factor
+
+| Category | Description |
+| --- | --- |
+| Participating Actors | |
+| Goal |  |
+| Trigger |  |
+| Preconditions | <ul><li></li></ul>|
+| Postconditions | <ul><li></li></ul> |
+| Basic flow | <ol><li></li><li></li><li></li><li></li></ol>  |
+| Exceptions | <ol start="3"><li><ol><li></li><li></ol></li></ol> |
+| Includes |  |
+| Related Artifacts |  |
