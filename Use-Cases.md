@@ -336,22 +336,22 @@ Use Case 22: Geolocation Nearby
 | Qualities |  |
 | Related Artifacts | US 10.03.01 |
 
-Use Case 23: View Task Assigned
+Use Case 23: View Task Assigned to Me
 
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task Provider |
-| Goal | List of task assigned made viewable  |
+| Goal | Task provider views a list of tasks that are assigned to him |
 | Trigger | Task Provider chooses the view task assigned option |
 | Preconditions | <ul><li>Task Provider is authenticated</li></ul> |
 | Postconditions | <ul><li>Task Provider views a list of task he is assigned</li></ul> |
-| Basic flow | <ol><li> Task Provider requests to view task assigned </li><li> System displays a list of task he is assigned, each with its task requester username, title, status, and accepted bid. </li></ol>  |
+| Basic flow | <ol><li> Task Provider requests to view task assigned </li><li>System displays a list of task he is assigned, each with its task requester username, title, status, and accepted bid. </li></ol>  |
 | Alternate flow |  |
 | Exceptions | |
 | Qualities |  |
 | Related Artifacts | US 06.01.01 |
 
-Use Case 24: View Task with Status Assigned
+Use Case 24: View Tasks of Mine with Status Assigned
 
 | Category | Description |
 | --- | --- |
