@@ -107,7 +107,7 @@ Use Case 7: Edit One Of My Tasks
 | Trigger | Task requester chooses edit option |
 | Preconditions | <ul><li>Task requester is authenticated</li></ul> |
 | Postconditions | <ul><li>The chosen task to be edited has been edited and is updated in the users task and systems database</li></ul> |
-| Basic flow | <ol><li>System displays all details of task chosen</li><li>User selects and modifies the fields that he would like to change</li><li>User notifies the system that he has finished editing</li><li>System stores and updates the modified fields in the user tasks and the systems database</li></ol> |
+| Basic flow | <ol><li>System displays all details of task chosen</li><li>Task requester selects and modifies the fields that he would like to change</li><li>Task requester notifies the system that he has finished editing</li><li>System stores and updates the modified fields in the user tasks and the systems database</li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start="3"><li>User changes are illegal<ol><li>System displays an error</li><li>System returns to step 1</li></ol></li></ol> |
 | Qualities | Must be able to do this while offline |
@@ -122,7 +122,7 @@ Use Case 8: Delete One Of My Tasks
 | Trigger | Task requester chooses the delete option |
 | Preconditions | <ul><li>Task requester is authenticated</li></ul> |
 | Postconditions | <ul><li>The chosen task to be deleted has been removed from the user's task and systems database</li></ul> |
-| Basic flow | <ol><li>System displays all details of chosen task</li><li>User notifies the system that he would like to delete this task</li><li>System asks user to confirm that he'd like to delete task</li><li>User confirms</li><li>System removes chosen task from user's tasks and the systems database</li></ol> |
+| Basic flow | <ol><li>System displays all details of chosen task</li><li>Task requester notifies the system that he would like to delete this task</li><li>System asks user to confirm that he'd like to delete task</li><li>Task requester confirms</li><li>System removes chosen task from user's tasks and the systems database</li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start="3"><li>Task has status assigned<ol><li>System displays warning or error</li><li>System returns to step 1</li></ol></li></ol> |
 | Qualities | Must be able to do this while offline |
@@ -270,7 +270,7 @@ Use Case 18: Add Task Photograph
 | Trigger | Task requester chooses the add photos option |
 | Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> Task requester is editing their task's details </li></ul> |
 | Postconditions | <ul><li> On success, the photograph is added to the viewable information for the requester's task </li></ul> |
-| Basic flow | <ol><li> System displays all details of the requesters chosen task </li><li> User requests to add a photograph </li><li> System verifies the adding of the photograph </li><li> User returns to the editing of their task details </li></ol> |
+| Basic flow | <ol><li> System displays all details of the requesters chosen task </li><li> Task requester requests to add a photograph </li><li> System verifies the adding of the photograph </li><li> Task requester returns to the editing of their task details </li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li> Photograph being added is larger than 65535 bytes <ol><li> System notifies the task requester that there photograph being added exceeds the maximum size allowed </li><li> Device returns to the  task detail editing </li></ol> |
 | Qualities |  |
@@ -284,10 +284,10 @@ Use Case 19: View Task Photograph
 | Goal | View the photograph that is attached to the task that is currently being viewed |
 | Trigger | Task requester/provider selects one of the photos in a specific task's details |
 | Preconditions | <ul><li> Task requester authenticated and logged in to the app </li> <li> Task requester/provider is viewing a task's details </li></ul> |
-| Postconditions | <ul><li> On success, the user is displayed the selected photograph </li></ul> |
-| Basic flow | <ol><li>System displays all details of chosen task </li><li> User selects to view a photograph found in the task's details </li><li> System displays the selected image to the user </li></ol> |
+| Postconditions | <ul><li> On success, the task requester or provider is displayed the selected photograph </li></ul> |
+| Basic flow | <ol><li>System displays all details of chosen task </li><li> Task requester or provider selects to view a photograph found in the task's details </li><li> System displays the selected image to the task requester or provider</li></ol> |
 | Alternate flow |  |
-| Exceptions | <ol start="2"><li>Task has no photographs to view <ol><li>System does not offer the user the ability to view a photograph </li></ol> | |
+| Exceptions | <ol start="2"><li>Task has no photographs to view <ol><li>System does not offer the task requester or provider the ability to view a photograph </li></ol> | |
 | Qualities |  |
 | Related Artifacts | US 09.02.01|
 
@@ -300,7 +300,7 @@ Use Case 20: Geolocation Set
 | Trigger | Task requester chooses a location on a map |
 | Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> Task requester is editing their task's details </li></ul>  |
 | Postconditions | <ul><li> On success, there will be a geo location attached to the task's details</li></ul> |
-| Basic flow | <ol><li> System displays all details of the requesters chosen task</li><li> User selects to add a geo location to the task details </li><li> System requests the location from the user </li><li> System verifies the location added </li><li> User returns to the editing of their task details </li></ol> |
+| Basic flow | <ol><li> System displays all details of the requesters chosen task</li><li> Task requester selects to add a geo location to the task details </li><li> System requests the location from the task requester</li><li> System verifies the location added </li><li> Task requester returns to the editing of their task details </li></ol> |
 | Alternate flow |  |
 | Exceptions |  |
 | Qualities |  |
@@ -311,13 +311,13 @@ Use Case 21: Geolocation View
 | Category | Description |
 | --- | --- |
 | Participating Actors | <ul><li> Task Provider </li><li> Task Requester </li></ul>|
-| Goal | User can view the geo location on a map for the currently selected task |
-| Trigger | User selects to view the geo location of the task that's currently being viewed |
-| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> User is viewing the details of a task </li></ul> |
-| Postconditions | <ul><li> On success, the geo location of tasks within 5km of the task provider current location is displayed on a map for the user to see</li></ul> |
-| Basic flow | <ol><li>System displays all details of chosen task </li><li> User selects to view a photograph found in the task's details </li><li> System displays the selected image to the user </li></ol> |
+| Goal | Task requester or provider can view the geo location on a map for the currently selected task |
+| Trigger | Task requester or provider selects to view the geo location of the task that's currently being viewed |
+| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> Task requester or provider is viewing the details of a task </li></ul> |
+| Postconditions | <ul><li> On success, the geo location of tasks within 5km of the task provider current location is displayed on a map for the task requester or provider to see</li></ul> |
+| Basic flow | <ol><li>System displays all details of chosen task </li><li> Task requester or provider selects to view a photograph found in the task's details </li><li> System displays the selected image to the task requester or provider</li></ol> |
 | Alternate flow |  |
-| Exceptions | <ol start="2"><li>Task has no geo location data to view <ol><li>System does not offer the user the ability to view the geo location information on a map </li></ol> | |
+| Exceptions | <ol start="2"><li>Task has no geo location data to view <ol><li>System does not offer the task requester or provider the ability to view the geo location information on a map </li></ol> | |
 | Qualities |  |
 | Related Artifacts | US 10.02.01|
 
@@ -326,13 +326,13 @@ Use Case 22: Geolocation Nearby
 | Category | Description |
 | --- | --- |
 | Participating Actors | <ul><li> Task Provider </li></ul>|
-| Goal | User can view a map with all the geo location positions and status of tasks within 5km from your location  |
-| Trigger | User selects to view the geo location of nearby tasks |
-| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> User's current location is available to the system </li></ul> |
-| Postconditions | <ul><li> On success, the geo location and status of nearby task is displayed on a map for the user to see</li></ul> |
+| Goal | Task provider can view a map with all the geo location positions and status of tasks within 5km from your location  |
+| Trigger | Task provider selects to view the geo location of nearby tasks |
+| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> Task provider's current location is available to the system </li></ul> |
+| Postconditions | <ul><li> On success, the geo location and status of nearby task is displayed on a map for the task provider to see</li></ul> |
 | Basic flow | <ol><li>	Task provider selects to view tasks near them </li><li> System gets the task provider's current location </li><li> System compares this location to the tasks that have a geo location </li><li> System finds locations that are within 5km<li> Displays the relevant locations with there status on a map</li></ol>|
 | Alternate flow |  |
-| Exceptions | <ol start="2"><li>There are no tasks within 5km <ol><li> System notifies the task provider that there are no tasks within 5km this and returns them to their previous action </li></ol></li></ol><ol start="3"><li>The user's location is not available to the system<ol><li> System notifies the user their location is unavailable and returns the user to their previous action </li></ol></li></ol> |
+| Exceptions | <ol start="2"><li>There are no tasks within 5km <ol><li> System notifies the task provider that there are no tasks within 5km this and returns them to their previous action </li></ol></li></ol><ol start="3"><li>The task provider's location is not available to the system<ol><li> System notifies the task provider their location is unavailable and returns the task provider to their previous action </li></ol></li></ol> |
 | Qualities |  |
 | Related Artifacts | US 10.03.01 |
 
