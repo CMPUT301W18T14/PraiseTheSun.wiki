@@ -79,7 +79,7 @@ Use Case 5: Add Task
 | Postconditions | <ul><li>Task requester's tasks and the system are updated and reflect the new tasks addition</li></ul> |
 | Basic flow | <ol><li>System prompts user to enter title, brief description, photographs (optional) and geolocation (optional) </li><li>Task requester inputs information</li> <li>System creates a task with the user input and initial status set to requested</li><li>System adds newly created task to requester's tasks and the system's database</li></ol> |
 | Alternate flow | |
-| Exceptions | <ol start="3"><li>If title and brief description are not filled<ol><li>System displays error</li><li>System returns to step 1</li></ol></li></ol> |
+| Exceptions | <ol start="3"><li>If title and brief description are not filled<ol><li>System displays error</li><li>System returns to step 1</li></ol></li></ol> <ol start="3"><li>If title length is greater than 30 characters or brief description length is greater than 300 characters<ol><li>System displays error</li><li>System returns to step 1</li></ol></li></ol> |
 | Qualities | Must be able to do this while offline |
 | Related Artifacts | US 01.01.01, US 02.02.01, US 08.01.01 |
 
