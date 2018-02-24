@@ -39,7 +39,7 @@ Use Case 2: Create Account
 | Postconditions | <ul><li>User has an account with a unique username and contact info associated with it</li></ul> |
 | Basic flow | <ol><li>System prompts user to enter username and password</li><li>User selects to create a new account</li><li>System prompts user to enter contact information and to create a new username and password</li><li>User provides the system with the requested information</li><li>System creates the account with the given credentials</li></ol> |
 | Exceptions | <ol start="4"><li>Username already in use<ol><li>System notifies user that the requested username is already in use and requests the user choose a different one.</li></ol></li></ol> |
-| Includes | US 03.02.01 (Edit Profile), US 03.03.01 (View User Contact Information) |
+| Includes | US 03.01.02, US 03.01.03 |
 | Related Artifacts | US 03.01.01 |
 
 Use Case 3: Edit Profile
