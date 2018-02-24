@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W18T14/PraiseTheSun/doc/CMPUT%20301%20-%20UML%20-%20Team%2014.png)
+![](https://github.com/CMPUT301W18T14/PraiseTheSun/blob/master/doc/CMPUT%20301%20-%20UML%20-%20Team%2014.png)
