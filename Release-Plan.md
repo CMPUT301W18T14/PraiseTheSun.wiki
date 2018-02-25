@@ -1,7 +1,6 @@
 Release Planning
-[](https://raw.githubusercontent.com/CMPUT301W18T14/PraiseTheSun/dev/doc/301T14ReleaseGanttChart.png)
-[](https://raw.githubusercontent.com/CMPUT301W18T14/PraiseTheSun/dev/doc/ReleasePlan.pdf)
-![](https://github.com/CMPUT301W18T14/PraiseTheSun/blob/dev/doc/301T14ReleaseGanttChart.png)
+[](https://raw.githubusercontent.com/CMPUT301W18T14/PraiseTheSun/master/doc/ReleasePlan.pdf)
+![](https://github.com/CMPUT301W18T14/PraiseTheSun/blob/master/doc/301T14ReleaseGanttChart.png)
 
 <!-- Code retrieved from https://github.com/CMPUT301F15T05/cuddly-quack/wiki/Release-Planning/_edit on 2018-02-15 -->
 ![](https://github.com/CMPUT301W18T14/PraiseTheSun/blob/master/doc/releaseplan.PNG)
