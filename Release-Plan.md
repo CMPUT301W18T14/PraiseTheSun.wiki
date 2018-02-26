@@ -1,4 +1,3 @@
-Release Planning
 [](https://raw.githubusercontent.com/CMPUT301W18T14/PraiseTheSun/master/doc/ReleasePlan.pdf)
 ![](https://github.com/CMPUT301W18T14/PraiseTheSun/blob/master/doc/301T14ReleaseGanttChart.png)
 
