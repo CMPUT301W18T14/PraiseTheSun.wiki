@@ -29,7 +29,7 @@ The team consists of:
 
 # Project Part 3
 1. [[Object-Oriented Analysis and Design|Object-Oriented Analysis and Design]]
-2. [[Test Cases|Test Cases]] 
+2. [[Test Cases|https://github.com/CMPUT301W18T14/PraiseTheSun/tree/master/app/src/androidTest/java/ca/ualbert/cs/tasko]] 
 
 # Project Part 4
 
