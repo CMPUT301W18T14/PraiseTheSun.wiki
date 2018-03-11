@@ -2,3 +2,5 @@ https://developer.android.com/training/implementing-navigation/nav-drawer.html
 
 Jest-Droid: Java RESTful client for Elastic Search
 https://github.com/searchbox-io/Jest/tree/master/jest-droid
+
+https://www.youtube.com/watch?v=e8x-nu9-_BM for getting images from the user's gallery
