@@ -32,5 +32,11 @@ The team consists of:
 2. [[Test Cases|https://github.com/CMPUT301W18T14/PraiseTheSun/tree/master/app/src/androidTest/java/ca/ualbert/cs/tasko]] 
 
 # Project Part 4
+1. [[Code Base Prototype|]]
+2. [[Code Documentation|]]
+3. [[Test Cases|https://github.com/CMPUT301W18T14/PraiseTheSun/tree/master/app/src/androidTest/java/ca/ualbert/cs/tasko]]
+4. [[Object-Oriented Design|Object-Oriented Analysis and Design]]
+5. [[Release Planning|Release Plan]]
+6. [[Reuse Statement|]]
 
 # Project Part 5
