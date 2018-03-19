@@ -1,3 +1,5 @@
+We used the following libraries in the development of this app:
+
 ## **Jest**
 * 
 
