@@ -431,4 +431,4 @@ Use Case 26: Preferred User
 | Exceptions | <ol start="2"><li> One or Both Users decline to provide a rating <ol><li> System will save any rating it can, if any exsists</li></ol> |
 | Qualities | A Task provider or requestor can gain a perferred status associated with thier profile if the average of thier recent ratings is above a threshold value |
 | Includes |  |
-| Related Artifacts |  |
+| Related Artifacts | Wow Factor |
