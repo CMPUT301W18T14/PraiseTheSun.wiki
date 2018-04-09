@@ -110,7 +110,7 @@ Use Case 7: Edit One Of My Tasks
 | Basic flow | <ol><li>System displays all details of task chosen</li><li>Task requester selects and modifies the fields that he would like to change</li><li>Task requester notifies the system that he has finished editing</li><li>System stores and updates the modified fields in the user tasks and the systems database</li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start="3"><li>User changes are illegal<ol><li>System displays an error</li><li>System returns to step 1</li></ol></li></ol> |
-| Qualities | Must be able to do this while offline |
+| Qualities | <ul><li>Must be able to do this while offline</li> <li>Includes the ability to filter Tasks by there status (Requested, Bidded, Assigned or Done)</li></ol> |
 | Related Artifacts | US 01.03.01 US 08.01.01 |
 
 Use Case 8: Delete One Of My Tasks
