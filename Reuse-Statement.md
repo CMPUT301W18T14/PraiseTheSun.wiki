@@ -5,6 +5,7 @@ We used the following libraries in the development of this app:
 
 ## **Gson by Google**
 * https://github.com/google/gson
+* Including RuntimeTypeAdapterFactory
 
 ## **Robotium**
 * https://github.com/RobotiumTech/robotium
