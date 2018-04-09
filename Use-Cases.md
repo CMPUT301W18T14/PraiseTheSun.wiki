@@ -23,7 +23,7 @@ Use Case 1:  Authenticate
 | Trigger | System requires authentication |
 | Preconditions | <ul><li>User has an account</li></ul>|
 | Postconditions | <ul><li>User is authenticated and able to use the features of the app</li></ul> |
-| Basic flow | <ol><li>System prompts user to enter username and password or to create an account</li><li>User enters username and password</li><li>System verifies that the credentials are valid</li><li>User is granted access to the application</li></ol>  |
+| Basic flow | <ol><li>System prompts user to enter username or to create an account</li><li>User enters username</li><li>System verifies that the credentials are valid</li><li>User is granted access to the application</li></ol>  |
 | Exceptions | <ol start="3"><li>Credentials are invalid<ol><li>System notifies user that the entered credentials are invalid</li><li>System returns to step 1</ol></li></ol> |
 | Includes | Create Account |
 | Related Artifacts | US 03.01.01 |
