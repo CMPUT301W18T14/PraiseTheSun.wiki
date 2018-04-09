@@ -47,4 +47,4 @@ The team consists of:
 5. [[Object-Oriented Design|Object-Oriented Analysis and Design]]
 6. [[Release Planning|Release Plan]]
 7. [[Reuse Statement|]]
-8. [Promotional Video](https://www.youtube.com/)
+8. [Promotional Video](https://youtu.be/YsYKI8yB-V8)
