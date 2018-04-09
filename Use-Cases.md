@@ -37,7 +37,7 @@ Use Case 2: Create Account
 | Trigger | User requests a new account |
 | Preconditions | None |
 | Postconditions | <ul><li>User has an account with a unique username and contact info associated with it</li></ul> |
-| Basic flow | <ol><li>System prompts user to enter username and password</li><li>User selects to create a new account</li><li>System prompts user to enter contact information (email and phone number) and to create a new username (max 12 characters) and password</li><li>User provides the system with the requested information</li><li>System creates the account with the given credentials</li></ol> |
+| Basic flow | <ol><li>System prompts user to enter username</li><li>User selects to create a new account</li><li>System prompts user to enter contact information (email and phone number) and to create a new username (max 12 characters)</li><li>User provides the system with the requested information</li><li>System creates the account with the given credentials</li></ol> |
 | Exceptions | <ol start="4"><li>Username already in use<ol><li>System notifies user that the requested username is already in use and requests the user choose a different one.</li></ol></li></ol> |
 | Related Artifacts | US 03.01.01, US 03.01.02, US 03.01.03 |
 
@@ -50,7 +50,7 @@ Use Case 3: Edit Profile
 | Trigger | User selects to edit profile |
 | Preconditions | <ul><li>User has an account</li><ul> |
 | Postconditions | <ul><li>Users account details are updated to the requested values</li></ul> |
-| Basic flow | <ol><li>User selects to edit Profile</li><li>System prompts the the user with the different details that are able to be changed</li><li>User changes the desired details</li><li>System Verifies the changes and applies them to the profile</li></ol>  |
+| Basic flow | <ol><li>User selects to edit profile</li><li>System prompts the the user with the different details that are able to be changed</li><li>User changes the desired details</li><li>System Verifies the changes and applies them to the profile</li></ol>  |
 | Alternate Flow | |
 | Exceptions | <ol start="3"><li>A value entered is invalid<ol><li>System notifies the user that the entered value was invalid</li><li>System returns to step 2</ol></li></ol> |
 | Related Artifacts | US 03.02.01 |
@@ -92,7 +92,7 @@ Use Case 6: View My Tasks
 | Trigger | Task requester chooses the view my tasks option |
 | Preconditions | <ul><li>Task requester is authenticated</li></ul> |
 | Postconditions | <ul><li>Task requester views a list of his tasks with their titles and statuses</li></ul> |
-| Basic flow | <ol><li>Task requester requests to view his requested tasks</li><li>System displays list of his requested tasks by displaying each tasks title and status</li></ol> |
+| Basic flow | <ol><li>Task requester requests to view his tasks</li><li>System displays list of his requested tasks by displaying each tasks title and status</li></ol> |
 | Alternate flow |  |
 | Exceptions |  |
 | Qualities | Must be able to do this while offline |
