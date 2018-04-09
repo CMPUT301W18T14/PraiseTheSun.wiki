@@ -8,3 +8,6 @@ We used the following libraries in the development of this app:
 
 ## **Robotium**
 * https://github.com/RobotiumTech/robotium
+
+## **Google Maps API** 
+* https://developers.google.com/maps/ 
