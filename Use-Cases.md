@@ -413,9 +413,9 @@ Use Case 26: Set Task Status to Requested
 
 **Wow Factor**\
 After a task has been successfully completed, the task provider and task requester rate the  
-transaction. The system will then look at the last 10 ratings for both a user's task  
+transaction. The system will then look at the last 5 ratings for both a user's task  
 providing and task requesting score, and if it surpasses a given threshold, the user's  
-profile will be visibly marked as a Preferred Provider and/or a Preferred Requester.   
+profile will be visibly marked as a Preferred User.   
 
 Use Case 26: Preferred User
 
