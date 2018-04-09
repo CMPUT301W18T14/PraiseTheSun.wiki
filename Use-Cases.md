@@ -110,7 +110,7 @@ Use Case 7: Edit One Of My Tasks
 | Basic flow | <ol><li>System displays all details of task chosen</li><li>Task requester selects and modifies the fields that he would like to change</li><li>Task requester notifies the system that he has finished editing</li><li>System stores and updates the modified fields in the user tasks and the systems database</li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start="3"><li>User changes are illegal<ol><li>System displays an error</li><li>System returns to step 1</li></ol></li></ol> |
-| Qualities | <ul><li>Must be able to do this while offline</li> <li>Includes the ability to filter Tasks by there status (Requested, Bidded, Assigned or Done)</li></ol> |
+| Qualities | <ul><li>Must be able to do this while offline</li></ol> |
 | Related Artifacts | US 01.03.01 US 08.01.01 |
 
 Use Case 8: Delete One Of My Tasks
@@ -125,7 +125,7 @@ Use Case 8: Delete One Of My Tasks
 | Basic flow | <ol><li>System displays all details of chosen task</li><li>Task requester notifies the system that he would like to delete this task</li><li>System asks user to confirm that he'd like to delete task</li><li>Task requester confirms</li><li>System removes chosen task from user's tasks and the systems database</li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start="3"><li>Task has status assigned<ol><li>System displays warning or error</li><li>System returns to step 1</li></ol></li></ol> |
-| Qualities | Must be able to do this while offline |
+| Qualities | <ol><li>Task requester requests to view his tasks</li><li>Send a notification to all users who had bids on the deleted task</li></ol> |
 | Related Artifacts | US 01.04.01 US 08.01.01 |
 
 Use Case 9: View Task Details
@@ -134,11 +134,11 @@ Use Case 9: View Task Details
 | --- | --- |
 | Participating Actors | Task requester or provider |
 | Goal | View the details for a given task |
-| Trigger | Task requester or provider selects a given task that he'd like to see details for |
+| Trigger | Task requester or provider selects a given task that they would like to see details for |
 | Preconditions | <ul><li> Task requester or provider is authenticated </li></ul> |
 | Postconditions | <ul><li> On success, task details for given task are displayed </li></ul> |
-| Basic flow | <ol><li>Task requester or provider declares he would like to view the task details for a task</li><li>System presents all the details for a given task, including its title, description, status, and lowest bid so far (if any)</li></ol> |
-| Alternate flow |  |
+| Basic flow | <ol><li>Task requester or provider requests to view the task details for a task</li><li>System presents all the details for a given task, including its title, description, status, and lowest bid so far (if any)</li></ol> |
+| Alternate flow | <ol><li>Task requester or provider requests to view the task details for a task</li><li>Depending on the status of the task, and if it is a Requestor or a Provider viewing the details, the Activity may display options to assign the Task or set it as complete, delete the Task, repost the Task or view bids on a Task.</li></ol> |
 | Exceptions |  |
 | Related Artifacts | US 02.01.01 |
 
@@ -154,7 +154,7 @@ Use Case 10: Make A Bid
 | Basic flow | <ol><li>Task provider finds a task that they want to bid on</li><li>Once the task is selected, the user is able to view more details on the task, such as other bids, and initiate bidding</li><li>They must provide the bid amount, and once placed, the task is updated with their bid</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li>Shows best previous bid<ol><li>Task provider is shown a bidding window with the best previous bid information to compare against</li></ol></li></ol> |
-| Qualities |  |
+| Qualities | <ul><li>Sends a notification to the requestor notifying them of the bid </li></ol> |
 | Related Artifacts | 05.01.01 |
 
 Use Case 11: Task Provider Views List Of Tasks
@@ -165,7 +165,7 @@ Use Case 11: Task Provider Views List Of Tasks
 | Goal | To view requested and bidded tasks |
 | Trigger | On main window, the Task Provider requests to view tasks|
 | Preconditions | <ul><li>Task provider authenticated and logged in</li><li>The device is connected to the internet to update available tasks</li></ul> |
-| Postconditions | <ul><li>On success, task provider can view tasks with the requester's username, title, status, lowest bid so far, and the Task provider's bid if placed.</li></ul> |
+| Postconditions | <ul><li>On success, task provider can view tasks with the requester's username, photo, title, status, lowest bid so far, and the Task provider's bid if placed.</li></ul> |
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider declares they would like to view their tasks</li><li> System shows the information asked by the task provider</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="3"><li>System unable to update tasks<ol><li>Task provider is shown previously loaded list of tasks</li></ol></li></ol> |
@@ -196,7 +196,7 @@ Use Case 13: Task Requester Views Tasks Bidded On
 | Trigger | Task requester requests to view bidded tasks |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester has at least one bidded task</li></ul> |
 | Postconditions | <ul><li>List of tasks bidded on, with information about the number of bids and best bid prices</li></ul> |
-| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider requests to view bidded tasks</li><li>The system displays tasks bidded on with relevant information such as best bid</li></ol>  |
+| Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider requests to view bidded tasks</li><li>The system displays tasks bidded on with relevant information including the minimum bid</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="2"><li>If Task provider has no tasks or no bids on a task<ol><li>Once clicked on the prompt, a message pops up showing no bids or tasks, no window is changed</li></ol></li></ol> |
 | Qualities |  |
@@ -207,10 +207,10 @@ Use Case 14: Task Requester Views Bids on a Task
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
-| Goal | To see the list of bids on the request|
-| Trigger | Task requester clicks on a task owned by the requester |
+| Goal | To see the list of bids on a Task they posted|
+| Trigger | Task requester clicks on a bidded Task owned by the requester |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
-| Postconditions | <ul><li>The bids on the task, with the name and price</li></ul> |
+| Postconditions | <ul><li>The bids on the task, with the name and price are display</li></ul> |
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider requests to view bids on a given task</li><li>System displays the bids with relevant information such as amount and bidder name</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="3"><li>If the task has no bids<ol><li>The user is notified there are no bids</li></ol></li></ol> |
@@ -225,10 +225,10 @@ Use Case 15: Task Requester Accepts Bid on a Task
 | Trigger | Task requester clicks on the "accept" button on a bid placed on the task |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
 | Postconditions | <ul><li>The bid is accepted, no new bids will show, and the task will no longer be visible in the list of tasks for task providers</li></ul> |
-| Basic flow | <ol><li>Task requester is logged in to the device and able to view bids of a given task</li><li>Task requester selects the "accept" button on the bid they prefer to accept</li><li>Once bid is accepted, other bids are removed from the task</li><li>The task requester is returned to the task and the task is updated to in-progress</li></ol>  |
+| Basic flow | <ol><li>Task requester is logged in to the device and able to view bids of a given task</li><li>Task requester selects the "accept" button on the bid they prefer to accept</li><li>Once bid is accepted, other bids are removed from the task</li><li>The task is updated to assigned at which point it can be reposted or assigned as done</li></ol>|
 | Alternate flow |  |
 | Exceptions | <ol start ="4"><li>If the accepted bid is removed<ol><li>User notified the bid is removed and asked to accept another bid</li></ol></li></ol> |
-| Qualities |  |
+| Qualities | <ul><li>Sends a notification to the provider notifying them they have been assigned to a task </li></ol> |
 | Related Artifacts | 05.06.01 |
 
 Use Case 16: Task Requester Declines Bid
@@ -243,7 +243,7 @@ Use Case 16: Task Requester Declines Bid
 | Basic flow | <ol><li>Task provider is logged in to the device and able to view the bids of a given task</li><li>Task provider selects a bid to remove</li><li>Once bid is rejected, removed from the list of bids</li></ol>  |
 | Alternate flow |  |
 | Exceptions | </li></ol> |
-| Qualities |  |
+| Qualities | <ul><li>Sends a notification to the provider notifying them of their declined bid </li></ol> |
 | Related Artifacts | 05.07.01 |
 
 Use Case 17: Search for Available Tasks
@@ -256,7 +256,7 @@ Use Case 17: Search for Available Tasks
 | Preconditions | <ul><li>Task provider is authenticated and logged into app</li><li>The device is connected to the internet</li></ul> |
 | Postconditions | <ul><li>On Success, Matching Tasks are displayed </li></ul> |
 | Basic flow | <ol><li> Device prompts Task Provider to enter Keywords</li><li> Task Provider submits Keywords</li><li>  Device lists matching Tasks with relevant information including the Task's title, status, lowest bid so far (if any) and the username of the Task Requester who requested the Task</li></ol>  |
-| Alternate flow |  |
+| Alternate flow | <ol><li> Device prompts Task Provider to enter Keywords</li><li> Task Provider does not provide Keywords</li><li>  Device displays a random assortment of Tasks with relevant information including the Task's title, status, photo, lowest bid so far (if any) and the username of the Task Requester who requested the Task</li></ol> |
 | Exceptions | <ol start ="3"><li> No Tasks found that match the Task Providers submitted Keywords <ol><li> Device notifys the Task Provider that no Tasks were found and suggests the use of new Keywords </li><li> Device returns to step 1 </li></ol></li></ol> <ol start ="3"><li> Search Query fails <ol><li> Device notifys the Task Provider that the search has Failed </li><li> Device returns to step 1 </li></ol>|
 | Qualities |  |
 | Related Artifacts | US 04.01.01 and 04.02.01 |
@@ -267,12 +267,12 @@ Use Case 18: Add Task Photograph
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | Task requester attaches one or more photographs as a viewable detail of a task |
-| Trigger | Task requester chooses the add photos option |
-| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> Task requester is editing their task's details </li></ul> |
+| Trigger | Task requester chooses the add photos option|
+| Preconditions | <ul><li> Task requester authenticated and logged in to the app </li><li> Task requester is editing their task's details or posting a new task </li></ul> |
 | Postconditions | <ul><li> On success, the photograph is added to the viewable information for the requester's task </li></ul> |
 | Basic flow | <ol><li> System displays all details of the requesters chosen task </li><li> Task requester requests to add a photograph </li><li> System verifies the adding of the photograph </li><li> Task requester returns to the editing of their task details </li></ol> |
 | Alternate flow |  |
-| Exceptions | <ol start ="2"><li> Photograph being added is larger than 65535 bytes <ol><li> System notifies the task requester that there photograph being added exceeds the maximum size allowed </li><li> Device returns to the  task detail editing </li></ol> |
+| Exceptions | <ol start ="2"><li> Photograph being added is larger than 65535 bytes <ol><li> System notifies the task requester that there photograph being added exceeds the maximum size allowed </li><li> Device trys to compress the photo before returning to the task detail editing </li></ol> |
 | Qualities |  |
 | Related Artifacts | US 09.01.01 and 09.03.01|
 
@@ -287,7 +287,7 @@ Use Case 19: View Task Photograph
 | Postconditions | <ul><li> On success, the task requester or provider is displayed the selected photograph </li></ul> |
 | Basic flow | <ol><li>System displays all details of chosen task </li><li> Task requester or provider selects to view a photograph found in the task's details </li><li> System displays the selected image to the task requester or provider</li></ol> |
 | Alternate flow |  |
-| Exceptions | <ol start="2"><li>Task has no photographs to view <ol><li>System does not offer the task requester or provider the ability to view a photograph </li></ol> | |
+| Exceptions | | |
 | Qualities |  |
 | Related Artifacts | US 09.02.01|
 
@@ -318,7 +318,7 @@ Use Case 21: Geolocation View
 | Basic flow | <ol><li>System displays all details of chosen task </li><li> Task requester or provider selects to view a photograph found in the task's details </li><li> System displays the selected image to the task requester or provider</li></ol> |
 | Alternate flow |  |
 | Exceptions | <ol start="2"><li>Task has no geo location data to view <ol><li>System does not offer the task requester or provider the ability to view the geo location information on a map </li></ol> | |
-| Qualities |  |
+| Qualities | <ol> User can select to get directions from their current location to t tasks location</ol> |
 | Related Artifacts | US 10.02.01|
 
 Use Case 22: Geolocation Nearby
@@ -412,10 +412,9 @@ Use Case 26: Set Task Status to Requested
 -->
 
 **Wow Factor**\
-After a task has been successfully completed, the task provider and task requester rate the  
-transaction. The system will then look at the last 5 ratings for both a user's task  
-providing and task requesting score, and if it surpasses a given threshold, the user's  
-profile will be visibly marked as a Preferred User.   
+After a task has been successfully completed, the task provider and task requester rate the transaction. 
+The system will then look at the last 5 ratings and if it surpasses a given threshold, the user's profile 
+will be visibly marked as a Preferred User.   
 
 Use Case 26: Preferred User
 
