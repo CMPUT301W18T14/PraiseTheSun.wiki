@@ -221,11 +221,11 @@ Use Case 15: Task Requester Accepts Bid on a Task
 | Category | Description |
 | --- | --- |
 | Participating Actors | Task requester |
-| Goal | To see the list of bids on the request|
-| Trigger | Task requester clicks on a bid placed on the task |
+| Goal | To accept a bid on the request|
+| Trigger | Task requester clicks on the "accept" button on a bid placed on the task |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
 | Postconditions | <ul><li>The bid is accepted, no new bids will show, and the task will no longer be visible in the list of tasks for task providers</li></ul> |
-| Basic flow | <ol><li>Task requester is logged in to the device and able to view bids of a given task</li><li>Task requester selects the bid they prefer to accept</li><li>Once bid is accepted, other bids are removed from the task</li><li>The task requester is returned to the task and the task is updated to in-progress</li></ol>  |
+| Basic flow | <ol><li>Task requester is logged in to the device and able to view bids of a given task</li><li>Task requester selects the "accept" button on the bid they prefer to accept</li><li>Once bid is accepted, other bids are removed from the task</li><li>The task requester is returned to the task and the task is updated to in-progress</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="4"><li>If the accepted bid is removed<ol><li>User notified the bid is removed and asked to accept another bid</li></ol></li></ol> |
 | Qualities |  |
