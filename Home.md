@@ -40,3 +40,11 @@ The team consists of:
 6. [[Reuse Statement|]]
 
 # Project Part 5
+1. [[Code Base Prototype|https://github.com/CMPUT301W18T14/PraiseTheSun/tree/master/app/src/main]]
+2. [[Code Documentation|https://github.com/CMPUT301W18T14/PraiseTheSun/tree/master/doc]]
+3. [[Use Cases|Use Cases]]
+4. [[Test Cases|https://github.com/CMPUT301W18T14/PraiseTheSun/tree/master/app/src/androidTest/java/ca/ualbert/cs/tasko]]
+5. [[Object-Oriented Design|Object-Oriented Analysis and Design]]
+6. [[Release Planning|Release Plan]]
+7. [[Reuse Statement|]]
+8. [[Promotional Video|]]
