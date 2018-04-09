@@ -210,7 +210,7 @@ Use Case 14: Task Requester Views Bids on a Task
 | Goal | To see the list of bids on the request|
 | Trigger | Task requester clicks on a task owned by the requester |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
-| Postconditions | <ul><li>The bids on the task, with the name, price, and comment of the bid shown</li></ul> |
+| Postconditions | <ul><li>The bids on the task, with the name and price</li></ul> |
 | Basic flow | <ol><li>Task provider is logged in to the device</li><li>Task provider requests to view bids on a given task</li><li>System displays the bids with relevant information such as amount and bidder name</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start ="3"><li>If the task has no bids<ol><li>The user is notified there are no bids</li></ol></li></ol> |
