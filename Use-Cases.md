@@ -426,9 +426,9 @@ Use Case 26: Preferred User
 | Trigger | A Tasks status changes from Assigned to Done |
 | Preconditions | <ul><li>Task requester and provider authenticated and logged in to the app</li><li>Task requestor has a task assigned to a Task provider</li></ul>|
 | Postconditions | <ul><li>The Task Provider and Task Requestor recieve a rating from one another </li></ul> |
-| Basic flow | <ol><li>Upon task completion, the system prompts both parties to rate one another via a notification </li><li>Task provider/requestor choose a rating and submit</li><li>System registers the ratings and saves them to the respective profiles</li></ol>  |
+| Basic flow | <ol><li>Upon task completion, the system prompts both parties to rate one another via a notification </li><li>Task provider/requestor choose a rating and submit</li><li>System registers the ratings and saves them to the respective profiles</li><li>If a Task Requestor chooses to repost a assigned task, they will be sent a notification to raet the Task Provider in the case that their inadequate service was the reason the task was reposted.</li></ol>  |
 | Alternate flow |  |
 | Exceptions | <ol start="2"><li> One or Both Users decline to provide a rating <ol><li> System will save any rating it can, if any exsists</li></ol> |
-| Qualities | A Task provider or requestor can gain a perferred status associated with thier profile if the average of thier recent ratings is above a threshold value |
+| Qualities | A Task provider or requestor can gain a perferred status associated with thier profile if the average of thier recent ratings is above a threshold value. This will show up as a star next to the users profile throught the app |
 | Includes |  |
 | Related Artifacts | Wow Factor |
