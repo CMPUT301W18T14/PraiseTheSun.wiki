@@ -237,7 +237,7 @@ Use Case 16: Task Requester Declines Bid
 | --- | --- |
 | Participating Actors | Task requester |
 | Goal | To remove a bid on a task|
-| Trigger | Task requester clicks on decline on a bid placed on the task |
+| Trigger | Task requester clicks on Reject on a bid placed on the task |
 | Preconditions | <ul><li>Task requester authenticated and logged in to the app</li><li>The device is connected to the internet</li><li>The task requester's task has at least one bid </li></ul> |
 | Postconditions | <ul><li>The bid is rejected, will be removed from the list of bids and the bid's task provider will be notified</li></ul> |
 | Basic flow | <ol><li>Task provider is logged in to the device and able to view the bids of a given task</li><li>Task provider selects a bid to remove</li><li>Once bid is rejected, removed from the list of bids</li></ol>  |
