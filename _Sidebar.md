@@ -6,7 +6,5 @@
 
 [Project Part 5](https://github.com/CMPUT301W18T14/PraiseTheSun/wiki#project-part-5)
 
-[References](https://github.com/CMPUT301W18T14/PraiseTheSun/wiki/References)
-
 <!-- code taken from https://github.com/CMPUT301F15T05/cuddly-quack/wiki/_Sidebar/_edit
  accessed on 2018-02-15 -->
