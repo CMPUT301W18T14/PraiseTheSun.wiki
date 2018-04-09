@@ -48,3 +48,5 @@ The team consists of:
 6. [[Release Planning|Release Plan]]
 7. [[Reuse Statement|]]
 8. [[Promotional Video|]]
+
+TEST. [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/wnE7jiRR9kQ&t=5s/0.jpg)](https://www.youtube.com/watch?v=wnE7jiRR9kQ&t=5s)
